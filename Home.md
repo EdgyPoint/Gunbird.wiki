@@ -1,4 +1,5 @@
 Welcome to the Project-1 wiki!
 
 
-Index  [[General Analysis|General Analysis]]
+Index  
+[[General Analysis|General Analysis]]
