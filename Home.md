@@ -17,3 +17,11 @@ Management:
 Code:
 * Jaume Surís Valhondo  
 * Github: [[Farmak09|https://github.com/Farmak09]]
+
+Art && Design:
+* Joel Cabaco Pérez
+* Github: [[Dynamiczero99|https://github.com/dynamiczero99]]
+
+Quality Assurance:
+* Lorién Portella López
+* Github: [[Witiza|https://github.com/Witiza]]
