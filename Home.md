@@ -4,6 +4,6 @@ Welcome to the Project-1 wiki!
 Index  
 [[General Analysis|General Analysis]]  
 [[Design|Design]]  
-[[UI|User interface (UI)]]  
+[[User interface (UI)|UI]]  
 [[Audio|Audio]]  
 [[Art|Art]]
