@@ -16,4 +16,4 @@ Management:
 
 Code:
 * Jaume Surís Valhondo  
-* _Github_: [[Farmak09|https://github.com/Farmak09]]
+* Github: [[Farmak09|https://github.com/Farmak09]]
