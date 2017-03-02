@@ -1,4 +1,4 @@
-![](http://static.giantbomb.com/uploads/original/4/44493/1651987-gunbirdall.jpg)
+![](file:///C:/Users/cristianpl/Desktop/logo2_big.png)
 Welcome to the Project-1 wiki!
 
 
