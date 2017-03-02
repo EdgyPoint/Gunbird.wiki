@@ -2,14 +2,14 @@
 Welcome to the Project-1 wiki!
 
 
-**Contents**  
+**Contents**
 * [[General Analysis|General Analysis]]  
 * [[Design|Design]]  
 * [[User interface (UI)|UI]]  
 * [[Audio|Audio]]  
 * [[Art|Art]]
 
-Students
+**Students**
  
 Management:
 * Cristian Palos Lasala  
