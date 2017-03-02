@@ -10,6 +10,3 @@ The Original Soundtrack of Gunbird consists of the following songs:
 - [Trump A](https://www.youtube.com/watch?v=yfOCAv-P9eI)
 - [Trump B](https://www.youtube.com/watch?v=M67lO_Rjxlw)
 -
-
-
-# Sound effects
