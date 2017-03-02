@@ -1,4 +1,4 @@
-![](file:///C:/Users/cristianpl/Desktop/logo2_big.png)
+http://www.peacefuldeath.net/gunbird/logo2_big.jpg
 Welcome to the Project-1 wiki!
 
 
