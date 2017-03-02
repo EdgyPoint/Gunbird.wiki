@@ -1,5 +1,6 @@
 ![](http://www.peacefuldeath.net/gunbird/logo2_big.jpg)
-![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png)![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
+![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png) ![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
+
 Welcome to the Project-1 wiki!
 
 Gunbird is a vertical scrolling shoot 'em up game developed and published by Psikyo. It was released for Japanese arcade machines in 1994. The game has been re-released by Atlus on the SEGA Saturn, and on Sony's Playstation by XS Games. The game has also been released in Steam under its American name, Mobile Light Force.
