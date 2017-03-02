@@ -1,4 +1,4 @@
-# Music
+## Music
 The Original Soundtrack of Gunbird consists of the following songs:
 - [Village](https://www.youtube.com/watch?v=_EWXDtJ_V7Q)
 - [Jungle](https://www.youtube.com/watch?v=XhJroAucSOE)
