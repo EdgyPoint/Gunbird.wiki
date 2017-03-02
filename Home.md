@@ -2,7 +2,7 @@
 Welcome to the Project-1 wiki!
 
 
-**Index**  
+**Contents**  
 * [[General Analysis|General Analysis]]  
 * [[Design|Design]]  
 * [[User interface (UI)|UI]]  
