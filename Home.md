@@ -1,6 +1,6 @@
 ![](http://www.peacefuldeath.net/gunbird/logo2_big.jpg)
 
-Welcome to the Project-1 wiki!
+Welcome to the Gunbird wiki!
 
 Gunbird is a vertical scrolling shoot 'em up game developed and published by Psikyo. It was released for Japanese arcade machines in 1994. The game has been re-released by Atlus on the SEGA Saturn, and on Sony's Playstation by XS Games. 
 
