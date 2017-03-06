@@ -12,6 +12,8 @@ In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the al
 
 ![](http://i.imgur.com/ETay7.jpg)
 
+_Mobile Light Force box_
+
 The box art was changed to a completely different one with three spy girls running through explosions, which did not have any kind of relation with the original design of the characters and the game.
 
  All the plot, including the end of the game, was fully removed and three of the playable characters (_Valnus, Ash and Tetsu_) were renamed as _Milf 2000, Jason Last_ and _John Suarez_ respectively, being the last two, the names of two _XS Games_ employees.  
