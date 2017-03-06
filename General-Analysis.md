@@ -10,3 +10,4 @@ In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the al
 ## Technical profile
 
 ##Genre
+***
