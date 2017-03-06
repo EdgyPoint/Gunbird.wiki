@@ -8,7 +8,8 @@ The game would be published in some other platforms like _Yahoo Mobile_ (2002) o
 The original game has an oficial sequel called _Gunbird 2_, launched in 1998, which was included in the _Gunbird Special Edition_ for _Playstation 2_ in 2005. 
 
 ### _Mobile Light Force_
-In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the already dying _Playstation_ console. The game, however, would change its name to a more _Americanized_ version and was published as _Mobile Light Force_. The box art was changed to a completely different one with three spy girls running through explosions, which did not have any kind of relation with the original design of the characters and the game. All the plot, including the end of the game, was fully removed and three of the playable characters (Valnus, Ash and Tetsu) were also renamed as Milf 2000, Jason Last and John Suarez respectively. 
+In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the already dying _Playstation_ console. The game, however, would change its name to a more _Americanized_ version and was published as _Mobile Light Force_. 
+The box art was changed to a completely different one with three spy girls running through explosions, which did not have any kind of relation with the original design of the characters and the game. All the plot, including the end of the game, was fully removed and three of the playable characters (Valnus, Ash and Tetsu) were also renamed as Milf 2000, Jason Last and John Suarez respectively. 
 
 ## Technical profile
 
