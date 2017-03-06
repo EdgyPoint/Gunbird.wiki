@@ -1,2 +1,2 @@
-# History of the game
+## History of the game
 Gunbird
