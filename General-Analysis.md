@@ -16,6 +16,8 @@ The box art was changed to a completely different one with three spy girls runni
 
 ## Technical profile
 ![](http://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f.jpg)
+__Gunbird Arcade machine__
+
 Gunbird used an Upright cabinet with a _Psikyo 1st Generation_ arcade system board. The system board was created in 1993 and used two processors: 68EC020 + PIC16C57 and a Zilog Z80 microprocessor for the audio, as well as a YM3812 sound chip.
 
 The cabinet used a Motorola 68020 CPU and a PIC16C57 microcontroller and had a raster resolution of 224 x 320 pixels(vertical) with 4096 colors. Since Gunbird could be played either alone or with another player, the cabinet has two controlers. 
