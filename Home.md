@@ -19,7 +19,7 @@ The game features a cast of five characters in scrolling levels with a variety o
 * [[Audio|Audio]]  
 * [[Art|Art]]
 
-## Group Members
+## Development Team
  
 Management:
 * Cristian Palos Lasala  
