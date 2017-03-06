@@ -16,7 +16,7 @@ The box art was changed to a completely different one with three spy girls runni
 
 ## Technical profile
 ![](http://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f.jpg)
-                                                                                                                   _Gunbird Arcade machine_
+_Gunbird Arcade Machine_
 
 Gunbird used an Upright cabinet with a _Psikyo 1st Generation_ arcade system board. The system board was created in 1993 and used two processors: 68EC020 + PIC16C57 and a Zilog Z80 microprocessor for the audio, as well as a YM3812 sound chip.
 
