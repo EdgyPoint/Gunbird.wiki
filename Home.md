@@ -1,10 +1,10 @@
 ![](http://www.peacefuldeath.net/gunbird/logo2_big.jpg)
 
-Welcome to the Gunbird wiki!
+Welcome to the _Gunbird_ wiki!
 
 ## About the game
 
-Gunbird is a vertical scrolling shoot 'em up game developed and published by _Psikyo_ and originally released for Japanese arcade machines in 1994.
+_Gunbird_ is a vertical scrolling shoot 'em up game developed and published by _Psikyo_ and originally released for Japanese arcade machines in 1994.
 
 ![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png)
 ![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png) 
