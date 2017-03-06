@@ -2,6 +2,8 @@
 
 Welcome to the Gunbird wiki!
 
+## About the game
+
 Gunbird is a vertical scrolling shoot 'em up game developed and published by Psikyo. It was released for Japanese arcade machines in 1994. The game has been re-released by Atlus on the SEGA Saturn, and on Sony's Playstation by XS Games. 
 
 ![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png)
@@ -10,14 +12,14 @@ Gunbird is a vertical scrolling shoot 'em up game developed and published by Psi
 
 The game features a cast of five characters in scrolling levels with a variety of enemies that shoot bullets at the character. The player has to advance and complete the different levels using regular projectiles and unique bombs as they evade the enemies' attacks. When killing enemies (and also upon dying), bombs and powerups may drop. Taking these powerups improves the character's shooting in different ways (depending on the chosen character), for example by increasing the fire rate or the spread of the bullets. 
 
-**Contents**
+## Contents
 * [[General Analysis|General Analysis]]  
 * [[Design|Design]]  
 * [[User interface (UI)|UI]]  
 * [[Audio|Audio]]  
 * [[Art|Art]]
 
-**Students**
+## Group Members
  
 Management:
 * Cristian Palos Lasala  
