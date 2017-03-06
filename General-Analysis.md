@@ -10,7 +10,7 @@ The original game has an oficial sequel called _Gunbird 2_, launched in 1998, wh
 ### _Mobile Light Force_
 In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the already dying _Playstation_ console. The game, however, would change its name to a more _Americanized_ version and was published as _Mobile Light Force_. 
 
-![](http://www.oldgameskw.com/uploads/2/6/8/4/26845662/754291.png)
+![](http://i.imgur.com/ETay7.jpg)
 
 The box art was changed to a completely different one with three spy girls running through explosions, which did not have any kind of relation with the original design of the characters and the game.
 
