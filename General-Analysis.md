@@ -1,11 +1,11 @@
 ## History of the game
-Gunbird was Psikyo's second shoot 'em up like game. It was originally published in Japanese arcades in 1994 and released a year later for the Sega Saturn and Playstation platforms through ports published by the Japaneses company Atlus. The ports included some new features missing in the Arcade version such as a fully animated opening movie or checkpoints to save your progress.
+Gunbird was _Psikyo's_ second shoot 'em up like game. It was originally published in Japanese arcades in 1994 and released a year later for the Sega Saturn and Playstation platforms through ports published by the Japaneses company _Atlus_. The ports included some new features missing in the Arcade version such as a fully animated opening movie or checkpoints to save your progress.
 It would not be until 2002 when the game would be published outside the Nippon country with its arrival to Europe and, a year later, to North America.
- 
-### Mobile Light Force
+The game would be published in some other platforms like _Yahoo Mobile_ (2002) or, the most recent ones, _Playstation Network_ (2009) and _Steam_ (2015). 
+The original game has an oficial sequel called _Gunbird 2_, launched in 1998, which was included in the _Gunbird Special Edition_ for _Playstation 2_ in 2005. 
 
-The game would be published in some other platforms like Yahoo Mobile (2002) or, the most recent ones, Playstation Network (2009) and Steam (2015). 
-The original game has an oficial sequel called Gunbird 2, launched in 1998, which was included in the Gunbird Special Edition for Playstation 2 in 2005. 
+### _Mobile Light Force_
+In 2003, the American company _XS Games_ decided to publish _Gunbird_ for the already dying _Playstation_ console. The game, however, would change its name to a more _Americanized_ version and was published as _Mobile Light Force_. 
 
 ## Technical profile
 
