@@ -1,7 +1,10 @@
 ## History of the game
 Gunbird was _Psikyo's_ second shoot 'em up like game. It was originally published in Japanese arcades in 1994 and released a year later for the Sega Saturn and Playstation platforms through ports published by the Japaneses company _Atlus_. The ports included some new features missing in the Arcade version such as a fully animated opening movie or checkpoints to save your progress.
+
 It would not be until 2002 when the game would be published outside the Nippon country with its arrival to Europe and, a year later, to North America.
+
 The game would be published in some other platforms like _Yahoo Mobile_ (2002) or, the most recent ones, _Playstation Network_ (2009) and _Steam_ (2015). 
+
 The original game has an oficial sequel called _Gunbird 2_, launched in 1998, which was included in the _Gunbird Special Edition_ for _Playstation 2_ in 2005. 
 
 ### _Mobile Light Force_
