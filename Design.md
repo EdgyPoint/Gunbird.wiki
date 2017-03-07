@@ -3,6 +3,7 @@
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
+#### Playable Characters
 |Character|Name|Description|
 |---------|----|-----------|
 |![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)|Ash|Ash is a 28-year-old German adventurer who flies with a jetpack and uses a sci-fi style gun to shot. During his plot, the player gets to know he is in fact an inventor and, when the game is played in cooperative mode with Marion, the player also discovers he is a pedophile and has some kind of interest in her.|
@@ -10,6 +11,10 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)| Yuan Nang| Yuan Nang is a strong-willed and courageous warrior girl inspired by the Chinese character Sun Wunkong from the old Chinese tale "Journey to the West". She is not really interested in any wish, but to fight strong monsters and destroy things.
 |![](http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg)|Tetsu| Tetsu is an old martial artist that flies using a flying machine with pedals. He is the only homosexual character in the game and is in search of the wishing mirror to resurrect his dead lover. 
 |![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily equiped robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
+
+#### Non-playable characters
+|Character|Name|Description|
+|---------|----|-----------|
 |![](http://www.hardcoregaming101.net/gunbird/characters-pirates1.png)|The Trump| The Trump is a group of three sky pirates who act as recurrent bosses during the the story, trying to stop the player using increasingly elaborated robot designs. The group consists of Ace (short, brown-haired boy), Claude (big guy) and their boss, the white-haired woman known as "The Boss". 
 |![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)|Atler| Atler is the Wishing Mirror Guardian and the final boss of the first Gunbird. He uses a spellbook and grants people's wishes quite literally. 
 
