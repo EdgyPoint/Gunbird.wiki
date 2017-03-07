@@ -29,6 +29,10 @@ The cabinet used a Motorola 68020 CPU and a PIC16C57 microcontroller and had a r
 
 ##Genre
 _Gunbird_ is a _Shoot 'em up_ game. _Shoot 'em ups_ are games where the player controls a character that must shoot at enemies that keep appearing, in a top-view perspective, usually obtaining power-ups that improve their shooting. The first _Shoot 'em up_ game is the known _Space Invaders_, which was released in 1978, even though _Spacewar!_, a game created in 1962 to demonstrate the power of the PDP-1 computer, can be described as a first version of what later would become a _Shoot 'em up_.
+![](http://www.thelogbook.com/phosphor/summer99/invader1.gif) 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Spacewar1.png/250px-Spacewar1.png)
+
+_Space Invaders (left) and Spacewar! (right)_
 
 _Gunbird_ resembles other games of the genre. As in _Aero Fighters_, the first levels are randomly chosen (both games' development team is almost the same). Also, lots of assets, such as the sprites for bullets and powerups, in _Gunbird_ are directly taken from _Psikyo_'s first game, _Samurai Aces_. These assets would be re-used again in posterior _Psikyo_ games, like in _Strikers 1945_ and its sequel. Besides that, _Gunbird_ plays like many other _Shoot 'em up_, as it's a game that doesn't innovate at all in terms of gameplay.
 
