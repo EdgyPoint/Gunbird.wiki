@@ -6,8 +6,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |Character|Name|Description|
 |---------|----|-----------|
 |![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)|Ash|Ash is a 28-year-old German adventurer who flies with a jetpack and uses a sci-fi style gun to shot. During his plot, the player gets to know he is in fact an inventor and, when the game is played in cooperative mode with Marion, the player also discovers he is a pedophile and has some kind of interest in her.|
-|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her pet Pom-Pom. Her goal is to become an adult because witches are more powerful when they're adults. She is is shown at some moments as selfish, frequently abusing her pet verbally and physically.
-Marion is the most iconic character of the Gunbird franchise and being somewhat of a mascot for Psikyo. 
+|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet Pom-Pom. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically. Marion is the most iconic character of the Gunbird franchise and being somewhat of a mascot for Psikyo.
  
 
 
