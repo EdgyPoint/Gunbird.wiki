@@ -7,7 +7,7 @@
 |![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)      |   description   |
 |---------------------------------------------------------------------|-----------------|  
 
-|![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg  |   description   |
+|![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)  |   description   |
 |---------------------------------------------------------------------|-----------------|
 
 ## Level Analysis
