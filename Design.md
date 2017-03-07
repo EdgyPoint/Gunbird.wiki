@@ -1,7 +1,7 @@
 ## Narrative Structure
 
 ### Characters
-In Gunbird we 
+In Gunbird we find
 
 |![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)   |    description  |
 |---------------------------------------------------------------------|-----------------|
@@ -20,6 +20,9 @@ In Gunbird we
 
 |![](http://www.hardcoregaming101.net/gunbird/characters-pirates1.png)|   description   |
 |---------------------------------------------------------------------|-----------------|  
+
+|![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)    |   description   |
+|---------------------------------------------------------------------|-----------------|
 
 ## Level Analysis
 
