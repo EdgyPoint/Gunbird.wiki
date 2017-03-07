@@ -1,7 +1,7 @@
 ## Narrative Structure
 
 ### Characters
-In Gunbird we find
+In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
 |![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)   |    description  |
 |---------------------------------------------------------------------|-----------------|
