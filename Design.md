@@ -29,7 +29,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/59SbqM1.png)|Green Robot|87|4000|
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1000|
 |![](http://i.imgur.com/mEP34le.png)|Blue Helicopter|1|200|
-|![](http://i.imgur.com/cIJLbfd.png)|Bridge Structure|10|3000|
+|![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3000|
+|![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3000|
 |![](http://i.imgur.com/CfMgBwI.png)|Orange Robot|89|6000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase| |  |  
 |![](http://i.imgur.com/2lzlTHP.png)|Boss 1st form|296|-|  |
