@@ -23,7 +23,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 ### Castle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-![](file:///C:/Users/crist/Desktop/Gunbird/minitank.PNG)
+|![](file:///C:/Users/crist/Desktop/Gunbird/minitank.PNG)|
 ## Gameplay
 
 ### Controls
