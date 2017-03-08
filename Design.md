@@ -47,7 +47,17 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](https://gyazo.com/37b02a168b39218873dc28144f3b1374)|Bug Helicopter|1|  |
+|![](http://imgur.com/a/97dyF)|Bug Helicopter|1|200|
+|![](http://imgur.com/a/OIXka)|Jungle Cottage|10|200|
+|![](http://imgur.com/a/Whw7R)|Red Machine Gun|15|400
+|![]()|Skull Airship|19|500|
+|![](http://imgur.com/a/bdcXr)|Mounted MiniTurret|5|200|
+|![](http://imgur.com/a/PQaBv)|Flying Cannon Robot|6|500|
+|![](http://imgur.com/a/JYmt2)|Boss: Flying Fortress (Phase 1)|90|0|
+|![](http://imgur.com/a6keEm6)|Fortress "Feet"|70|2000|
+|![](http://imgur.com/a/7NdmX)|Fortress Side Guns|25|1000|
+|![](http://imgur.com/a/pAD30)|Fortress Turrets|80|1000|
+
 
 ### Items
 |Image|Name|Description|
