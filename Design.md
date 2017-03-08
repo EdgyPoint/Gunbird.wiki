@@ -26,11 +26,11 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |-----|----|---------|-----|-----------|---------------|
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4000|
-|![](http://i.imgur.com/59SbqM1.png)|Green Robot|87|4000|
-|![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
+|![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4000|
+|![](http://i.imgur.com/NHRzq58.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3000|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
-|![](http://i.imgur.com/mEP34le.png)|Blue Helicopter|1|200|
+|![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1000|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
@@ -47,11 +47,11 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](http://i.imgur.com/fzXZLAC.png)|Bug Helicopter|1|200|
+|![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|
 |![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|
 |![](http://i.imgur.com/58HE8RN.png)|Ace's Earth Robot|92|6000|
 |![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400
-|![](http://i.imgur.com/jQzHTjr.png)|Skull Airship|19|500|
+|![](http://i.imgur.com/jQzHTjr.png)|The Trump Airship|19|500|
 |![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|
 |![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5000|
@@ -63,6 +63,22 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/T1qKWKr.png)|Fortress Auxiliary Engine|24|2000|
 |![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|0|
 
+
+#### Village Level
+|Image|Name|HitPoints|Score|Description|Also appears in|
+|-----|----|---------|-----|-----------|---------------|
+|![](http://i.imgur.com/jUqNxhF.png)|The Trump Airship|19|500|
+|![](http://i.imgur.com/eJavybZ.png)|Rotating Turret|2|500|
+|![](http://i.imgur.com/vOkgYTU.png)|Heavy Armored Robot|87|4000|
+|![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|
+|![](http://i.imgur.com/eGca9C1.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/EwSlCzH.png)|Chimney Cannon|10|200|
+|![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|
+|![](http://i.imgur.com/WGgfPNk.png)|Flying Gunner Robot|8|400|
+|![](http://i.imgur.com/fZ1MX3x.png)|Turretcopter|1|200|
+
+|![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|
+|![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|
 
 ### Items
 |Image|Name|Description|
