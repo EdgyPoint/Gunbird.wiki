@@ -25,6 +25,10 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |-----|----|---------|-----|-----------|---------------|
 |![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/59SbqM1.png)|Green Robot|87|4000|
+|![](http://i.imgur.com/bSannSW.png)|Tower Machineguns|20|1000|
+
+
 ## Gameplay
 
 ### Controls
