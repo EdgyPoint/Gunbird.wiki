@@ -20,7 +20,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 
 ## Level Analysis
 
-### Castle level
+### Enemies
+#### Castle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
 |![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
@@ -33,14 +34,14 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/r7sFBDE.png)|Vase| |  |  
 |![](http://i.imgur.com/2lzlTHP.png)|Boss 1st form|296|-|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss Final Form|347|  |
-|![](http://i.imgur.com/c0JbnOY.png)|Power up| - |  |   |
 
 
-### Mine Level
+#### Mine Level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
 
-
+### Items
+|Image|Name|Description|
 
 ## Gameplay
 
