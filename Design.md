@@ -36,6 +36,11 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/c0JbnOY.png)|Power up| - |  |   |
 
 
+### Mine Level
+|Image|Name|HitPoints|Score|Description|Also appears in|
+|-----|----|---------|-----|-----------|---------------|
+
+
 
 ## Gameplay
 
