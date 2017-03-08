@@ -35,8 +35,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
 |![](http://i.imgur.com/CfMgBwI.png)|Orange Robot|89|6000|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss 1st form|296|-|  |
-|![](http://i.imgur.com/wS61qKL.png)|Boss Final Form|347|  |
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|-|  |
+|![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
 
 
 #### Mine Level
@@ -56,7 +56,9 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|
 |![](http://i.imgur.com/a6keEm6.png)|Fortress "Feet"|70|2000|
 |![](http://i.imgur.com/LlcyFra.png)|Fortress Side Guns|25|1000|
+|![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|
 |![](http://i.imgur.com/skTOcZX.png)|Fortress Turrets|80|1000|
+|![](http://i.imgur.com/T1qKWKr.png)|Fortress Auxiliary Engine|24|2000|
 
 
 ### Items
