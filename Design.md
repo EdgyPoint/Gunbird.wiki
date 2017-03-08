@@ -79,7 +79,9 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/drHoFmT.png)|The Trump Robot Trio|116 each|6000 each|
 |![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|
 |![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|
+|![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1000|
 |![](http://i.imgur.com/lZPaImZ.png)|Railbot Arm|77|2000|
+|![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10000|
 
 ### Items
 |Image|Name|Description|
