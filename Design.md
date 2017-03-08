@@ -16,14 +16,14 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |Character|Name|Description|
 |---------|----|-----------|
 |![](http://www.hardcoregaming101.net/gunbird/characters-pirates1.png)|The Trump| _The Trump_ is a group of three sky pirates who act as recurrent bosses during the the story, trying to stop the player using increasingly elaborated robot designs. The group consists of Ace (short, brown-haired boy), Claude (big guy) and their boss, the white-haired woman known as "The Boss". 
-|![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)|Atler| Atler is the _Wishing Mirror Guardian_ and the final boss of the first _Gunbird_. He uses a spellbook and grants people's wishes quite literally. 
+|![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)|Atler| Atler is the _Wishing Mirror Guardian_ and the final boss of _Gunbird_. He uses a spellbook and grants people's wishes quite literally. 
 
 ## Level Analysis
 
 ### Castle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](http://i.imgur.com/NHRzq58.png)|Minitank|2| |
+|![](http://i.imgur.com/NHRzq58.png)|Turret 1|2| |
 |
 ## Gameplay
 
