@@ -34,8 +34,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1000|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
-|![](http://i.imgur.com/CfMgBwI.png)|Orange Robot|89|6000|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|-|  |
+|![](http://i.imgur.com/CfMgBwI.png)|Claude's Earth Robot|89|6000|
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
 
 
