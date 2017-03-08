@@ -32,6 +32,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/CfMgBwI.png)|Orange Robot|89|6000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase| |  |  
 |![](http://i.imgur.com/2lzlTHP.png)|Boss 1st form|296|-|  |
+|![](http://i.imgur.com/wS61qKL.png)|Boss Final Form|347|  |
 
 
 
