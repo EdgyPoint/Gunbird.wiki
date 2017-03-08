@@ -43,6 +43,12 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
 
+
+#### Jungle level
+|Image|Name|HitPoints|Score|Description|Also appears in|
+|-----|----|---------|-----|-----------|---------------|
+|![](https://gyazo.com/37b02a168b39218873dc28144f3b1374)|Bug Helicopter|1|  |
+
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
