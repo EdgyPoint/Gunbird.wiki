@@ -24,15 +24,17 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 #### Castle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
-|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/axr9UoG.png)|Skull Airship|19|500|
+|![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4000|
 |![](http://i.imgur.com/59SbqM1.png)|Green Robot|87|4000|
-|![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1000|
-|![](http://i.imgur.com/mEP34le.png)|Blue Helicopter|1|200|
+|![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
 |![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3000|
+|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/mEP34le.png)|Blue Helicopter|1|200|
+|![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1000|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3000|
+|![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
 |![](http://i.imgur.com/CfMgBwI.png)|Orange Robot|89|6000|
-|![](http://i.imgur.com/r7sFBDE.png)|Vase| |  |  
 |![](http://i.imgur.com/2lzlTHP.png)|Boss 1st form|296|-|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss Final Form|347|  |
 
