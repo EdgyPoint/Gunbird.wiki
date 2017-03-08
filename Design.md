@@ -24,7 +24,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 #### Castle level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](http://i.imgur.com/axr9UoG.png)|Skull Airship|19|500|
+|![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4000|
 |![](http://i.imgur.com/59SbqM1.png)|Green Robot|87|4000|
 |![](http://i.imgur.com/NHRzq58.png)|Turret 1|2|500|
