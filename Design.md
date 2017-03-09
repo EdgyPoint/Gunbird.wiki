@@ -69,7 +69,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
 |![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|  |
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
 
 #### Jungle level
