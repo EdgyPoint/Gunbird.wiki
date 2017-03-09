@@ -22,8 +22,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 
 ### Enemies
 #### Castle level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4,000|
 |![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|
@@ -40,8 +40,8 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 
 
 #### Jungle level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|
 |![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|
 |![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|
