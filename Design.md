@@ -1,3 +1,18 @@
+#### Playable Characters
+|Character|Name|Description|
+|---------|----|-----------|
+|![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)|Ash|Ash is a 28-year-old German adventurer who flies with a jetpack and uses a sci-fi style gun to shot. During his plot, the player gets to know he is in fact an inventor and, when the game is played in cooperative mode with Marion, the player also discovers he is a pedophile and has some kind of interest in her.|
+|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet _Pomme-Pomme_. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically.
+|![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)| Yuan Nang| Yuan Nang is a strong-willed and courageous warrior girl inspired by the Chinese character _Sun Wukong_ from the old Chinese tale _"Journey to the West"_. She is not really interested in any wish, but to fight strong monsters and destroy things.
+|![](http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg)|Tetsu| Tetsu is an old martial artist that flies using a flying machine with pedals. He is the only homosexual character in the game and is in search of the wishing mirror to resurrect his dead lover. 
+|![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily armored robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
+
+#### Non-playable characters
+|Character|Name|Description|
+|---------|----|-----------|
+|![](http://www.hardcoregaming101.net/gunbird/characters-pirates1.png)|The Trump| _The Trump_ is a group of three sky pirates who act as recurrent bosses during the the story, trying to stop the player using increasingly elaborated robot designs. The group consists of Ace (short, brown-haired boy), Claude (big guy) and their boss, the white-haired woman known as "The Boss". 
+|![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)|Atler| Atler is the _Wishing Mirror Guardian_ and the final boss of _Gunbird_. He uses a spellbook and grants people's wishes quite literally. 
+
 ## Narrative Structure
 
 ![](http://i.imgur.com/SyGPMsM.png)
@@ -19,20 +34,6 @@ In the 1-player version, each character has two different endings, one for each 
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
-#### Playable Characters
-|Character|Name|Description|
-|---------|----|-----------|
-|![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)|Ash|Ash is a 28-year-old German adventurer who flies with a jetpack and uses a sci-fi style gun to shot. During his plot, the player gets to know he is in fact an inventor and, when the game is played in cooperative mode with Marion, the player also discovers he is a pedophile and has some kind of interest in her.|
-|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet _Pomme-Pomme_. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically.
-|![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)| Yuan Nang| Yuan Nang is a strong-willed and courageous warrior girl inspired by the Chinese character _Sun Wukong_ from the old Chinese tale _"Journey to the West"_. She is not really interested in any wish, but to fight strong monsters and destroy things.
-|![](http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg)|Tetsu| Tetsu is an old martial artist that flies using a flying machine with pedals. He is the only homosexual character in the game and is in search of the wishing mirror to resurrect his dead lover. 
-|![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily armored robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
-
-#### Non-playable characters
-|Character|Name|Description|
-|---------|----|-----------|
-|![](http://www.hardcoregaming101.net/gunbird/characters-pirates1.png)|The Trump| _The Trump_ is a group of three sky pirates who act as recurrent bosses during the the story, trying to stop the player using increasingly elaborated robot designs. The group consists of Ace (short, brown-haired boy), Claude (big guy) and their boss, the white-haired woman known as "The Boss". 
-|![](http://www.hardcoregaming101.net/gunbird/character-atler.jpg)|Atler| Atler is the _Wishing Mirror Guardian_ and the final boss of _Gunbird_. He uses a spellbook and grants people's wishes quite literally. 
 
 ## Level Analysis
 
@@ -53,7 +54,6 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
 |![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
-
 
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|
