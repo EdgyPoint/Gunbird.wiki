@@ -41,6 +41,17 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |__Characters__|__Ending__|
 |--------------|----------|
 |Marion-Ash|Marion's wish is fulfilled. She wishes to grow up because she thinks this way Ash will like her more, but, when she has already grown up, Ash refuses her saying he "is not interested in older woman"
+|Marion-Tetsu|Marion and Tetsu are arguing about who's whish will be granted. While they are arguing, The Trump sneakes out and wishes the strongest robot in the world. They conquer the world in three hours but, thirty minutes later, they run out of battery
+|Marion-Valnus|Valnus thinks Marion is going to wish something about her family, but instead, she wishes to conquer the world
+|Marion-Yuan Nang|Marion and Yuan argue about the wish. Pomme-Pomme, who is watching them arguing, wishes they would stop arguing. Atler concedes his wish 
+|Ash-Yuan Nang|They both think about a wish. Atler asks someone for a wish but they want "to think for a while". Atler interprets it as their wish
+|Ash-Tetsu|Tetsu wants a handsome boyfriend, while Ash wants a space rocket. Atler makes a handsome rocket space boy. 
+|Ash-Valnus|They become great adventurers in the universe
+|Tetsu-Yuan Nang|THey become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
+|Tetsu-Valnus|Tetsu wishes to transform Valnus into a human (expecting him to be handsome)
+|Valnus-Yuan Nang|Yuan wishes to be the strongest person in the world and, after that, hits Valnus
+|
+
 ## Level Analysis
 
 ### Enemies
