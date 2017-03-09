@@ -50,7 +50,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Tetsu-Yuan Nang|THey become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
 |Tetsu-Valnus|Tetsu wishes to transform Valnus into a human (expecting him to be handsome)
 |Valnus-Yuan Nang|Yuan wishes to be the strongest person in the world and, after that, hits Valnus|
-|
+
 
 ## Level Analysis
 
