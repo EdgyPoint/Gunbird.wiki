@@ -10,7 +10,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet _Pom-Pom_. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically.
 |![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)| Yuan Nang| Yuan Nang is a strong-willed and courageous warrior girl inspired by the Chinese character _Sun Wukong_ from the old Chinese tale _"Journey to the West"_. She is not really interested in any wish, but to fight strong monsters and destroy things.
 |![](http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg)|Tetsu| Tetsu is an old martial artist that flies using a flying machine with pedals. He is the only homosexual character in the game and is in search of the wishing mirror to resurrect his dead lover. 
-|![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily equiped robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
+|![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily armored robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
 
 #### Non-playable characters
 |Character|Name|Description|
