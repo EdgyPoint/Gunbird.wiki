@@ -40,7 +40,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 
 |__Characters__|__Ending__|
 |--------------|----------|
-|Marion-Ash|Marion's wish is fulfilled. She wishes to grow up because she thinks this way Ash will like her more, but when she is old, Ash refuses her saying he "is not interested in older woman"
+|Marion-Ash|Marion's wish is fulfilled. She wishes to grow up because she thinks this way Ash will like her more, but, when she has already grown up, Ash refuses her saying he "is not interested in older woman"
 ## Level Analysis
 
 ### Enemies
