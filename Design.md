@@ -92,7 +92,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
 |![](http://i.imgur.com/nv0XBiF.png)|Turretcopter|1|200|
 |![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
-|![](http://i.imgur.com/A3xJLxG.png),![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
+|![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|0|
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
 |![](http://i.imgur.com/EgrLMXc.png)|Pterodactile Wing|  |4,000|
