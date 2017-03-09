@@ -37,6 +37,7 @@ In the 1-player version, each character has two different endings, one for each 
 |Yuan Nang|She laughs at Atler for its weakness and decides to make him her follower and apprentice.|She Kills Atler and becomes the mirror guardian|
 
 In the 2-players version, all the endings are changed, as only the wish of one of the players can be granted by the Mirror Guardian.
+
 |__Characters__|__Ending__|
 |--------------|----------|
 |Marion-Ash|Marion's wish is fulfilled. She wishes to grow up because she thinks this way Ash will like her more, but when she is old, Ash refuses her saying he "is not interested in older woman"
