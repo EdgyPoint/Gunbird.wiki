@@ -9,8 +9,13 @@ The game follows the same structure for all the characters, only varying the end
 
 In the 1-player version, each character has two different endings, one for each wish.
 
-__Marion__
-_-First Wish:_  
+|__Character__|__First Wish__|__Second Wish__|
+|---------|----------|-----------|  
+|Marion|To become the greatest magician ever|While Marion is unconscious, Pomme-Pomme tells his wish: to become the king of the universe|
+|Ash|To have the greatest head in the world|A Glamorous woman with long hair|
+|Tetsu|To bring back to life his young lover, who died 40 years ago|To have a younger body again|
+|Valnus|To make his country, Russia, the greatest country in the world|To become human|
+|Yuan Nang|She makes Atler her follower|She Kills Atler and becomes the mirror guardian|
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
