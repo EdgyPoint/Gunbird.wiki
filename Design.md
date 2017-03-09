@@ -34,14 +34,9 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
-|![](http://i.imgur.com/CfMgBwI.png)|Claude's Earth Robot|89|6,000|
+|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
 |![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|296|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
-
-
-#### Mine Level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
 
 
 #### Jungle level
@@ -49,13 +44,13 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |-----|----|---------|-----|-----------|---------------|
 |![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|
 |![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|
-|![](http://i.imgur.com/58HE8RN.png)|Ace's Earth Robot|92|6,000|
+|![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|
 |![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400
 |![](http://i.imgur.com/jQzHTjr.png)|The Trump Airship|19|500|
 |![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|
 |![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|
-|![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Earth Robot|92|6,000|
+|![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|
 |![](http://i.imgur.com/a6keEm6.png)|Fortress "Feet"|70|2,000|
 |![](http://i.imgur.com/LlcyFra.png)|Fortress Side Guns|25|1,000|
 |![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|
@@ -102,6 +97,12 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
 |![](http://i.imgur.com/EgrLMXc.png)|Pterodactile Wing|  |4,000|
 |![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|  |0|
+
+
+#### Mine Level
+|Image|Name|HitPoints|Score|Description|Also appears in|
+|-----|----|---------|-----|-----------|---------------|
+
 
 
 
