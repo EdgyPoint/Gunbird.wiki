@@ -67,7 +67,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 #### Village Level
 |Image|Name|HitPoints|Score|Description|Also appears in|
 |-----|----|---------|-----|-----------|---------------|
-|![](http://i.imgur.com/jUqNxhF.png)|The Trump Airship|19|500|
+|![](http://i.imgur.com/jUqNxhF.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/eJavybZ.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/vOkgYTU.png)|Heavy Armored Robot|87|4,000|
 |![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|
@@ -82,6 +82,24 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|
 |![](http://i.imgur.com/lZPaImZ.png)|Railbot Arm|77|2,000|
 |![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|
+
+
+#### Sea level
+|Image|Name|HitPoints|Score|Description|Also appears in|
+|-----|----|---------|-----|-----------|---------------|
+|![](http://i.imgur.com/XhjdnwB.png)|Trump Airship|19|500|
+|![](http://i.imgur.com/apdiAYf.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|
+|![](http://i.imgur.com/oIRlKHS.png)|Turret Tower|48|2,000|
+|![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|
+|![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|
+|![](http://i.imgur.com/JjKqhxP.png)|Flying Gunner Robot|8|400|
+|![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
+|![](http://i.imgur.com/nv0XBiF.png)|Turretcopter|1|200|
+|![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
+|![](http://i.imgur.com/A3xJLxG.png),![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
+
+
 
 ### Items
 |Image|Name|Description|
