@@ -45,7 +45,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Marion-Valnus|Valnus thinks Marion is going to wish something about her family, but instead, she wishes to conquer the world
 |Marion-Yuan Nang|Marion and Yuan argue about the wish. Pomme-Pomme, who is watching them arguing, wishes they would stop arguing. Atler concedes his wish 
 |Ash-Yuan Nang|They both think about a wish. Atler asks someone for a wish but they want "to think for a while". Atler interprets it as their wish
-|Ash-Tetsu|Tetsu wants a handsome boyfriend, while Ash wants a space rocket. Atler makes a handsome rocket space boy. 
+|Ash-Tetsu|Tetsu wants a handsome boyfriend, while Ash wants a space rocket. Atler makes a handsome rocket space boy
 |Ash-Valnus|They become great adventurers in the universe
 |Tetsu-Yuan Nang|THey become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
 |Tetsu-Valnus|Tetsu wishes to transform Valnus into a human (expecting him to be handsome)
