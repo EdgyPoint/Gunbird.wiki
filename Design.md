@@ -1,11 +1,12 @@
 ## Narrative Structure
 
-![](http://i.imgur.com/zxmFTK6.png)
+![](http://i.imgur.com/SyGPMsM.png)
 
 
 _Visual graph of the narrative structure in Gunbird_
 
-The game follows the same structure for all the characters, only varying the endings for each one of them. Each character
+The game follows the same structure for all the characters, only varying the endings for each one of them. There are two general endings: the Good one, achieved when the player defeats Atler, the final boss, and the Bad one, which only occurs when the player is defeated by him.
+In the 1-player version, each character has two different endigns
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
@@ -13,7 +14,7 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |Character|Name|Description|
 |---------|----|-----------|
 |![](http://www.hardcoregaming101.net/gunbird/character-ash.jpg)|Ash|Ash is a 28-year-old German adventurer who flies with a jetpack and uses a sci-fi style gun to shot. During his plot, the player gets to know he is in fact an inventor and, when the game is played in cooperative mode with Marion, the player also discovers he is a pedophile and has some kind of interest in her.|
-|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet _Pom-Pom_. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically.
+|![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)|Marion|Marion is a 13-year-old English witch who travels with her rabbit pet _Pomme-Pomme_. Her goal is to become an adult because witches are more powerful when they're adults. She is shown at some moments as selfish, frequently abusing her pet verbally and physically.
 |![](http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg)| Yuan Nang| Yuan Nang is a strong-willed and courageous warrior girl inspired by the Chinese character _Sun Wukong_ from the old Chinese tale _"Journey to the West"_. She is not really interested in any wish, but to fight strong monsters and destroy things.
 |![](http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg)|Tetsu| Tetsu is an old martial artist that flies using a flying machine with pedals. He is the only homosexual character in the game and is in search of the wishing mirror to resurrect his dead lover. 
 |![](http://www.hardcoregaming101.net/gunbird/character-valnus.jpg)|Valnus| Valnus is a heavily armored robot that works for the Communist Russia government. He secretely wishes to be a human so that he would not have to follow orders from his overlords. 
