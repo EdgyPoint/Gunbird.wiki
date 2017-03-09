@@ -7,7 +7,10 @@ _Visual graph of the narrative structure in Gunbird_
 
 The game follows the same structure for all the characters, only varying the endings for each one of them. There are two general endings: the Good one, achieved when the player defeats the final boss, and the Bad one, which only occurs when the player is defeated by him.
 
-In the 1-player version, each character has two different endings, one for each wish. 
+In the 1-player version, each character has two different endings, one for each wish.
+
+__Marion__
+_-First Wish:_  
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
