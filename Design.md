@@ -51,17 +51,17 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|
 |![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|
-|![](http://i.imgur.com/a6keEm6.png)|Fortress "Feet"|70|2,000|
-|![](http://i.imgur.com/LlcyFra.png)|Fortress Side Guns|25|1,000|
+|![](http://i.imgur.com/a6keEm6.png)|Boss Part: Fortress "Feet"|70|2,000|
+|![](http://i.imgur.com/LlcyFra.png)|Boss Part: Fortress Side Guns|25|1,000|
 |![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|
-|![](http://i.imgur.com/skTOcZX.png)|Fortress Turrets|80|1,000|
-|![](http://i.imgur.com/T1qKWKr.png)|Fortress Auxiliary Engine|24|2,000|
+|![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|
+|![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|
 |![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|
 
 
 #### Village Level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/jUqNxhF.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/eJavybZ.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/vOkgYTU.png)|Heavy Armored Robot|87|4,000|
@@ -75,13 +75,13 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|
 |![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|
 |![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|
-|![](http://i.imgur.com/lZPaImZ.png)|Railbot Arm|77|2,000|
+|![](http://i.imgur.com/lZPaImZ.png)|Boss Part: Railbot Arms|77|2,000|
 |![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|
 
 
 #### Sea level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/XhjdnwB.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/apdiAYf.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|
@@ -95,13 +95,13 @@ In Gunbird we find 9 main characters, 5 of them playable and the other 4 as boss
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|0|
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
-|![](http://i.imgur.com/EgrLMXc.png)|Pterodactile Wing|  |4,000|
+|![](http://i.imgur.com/EgrLMXc.png)|Boss Part: Pterodactile Wing|  |4,000|
 |![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|  |0|
 
 
 #### Mine Level
-|Image|Name|HitPoints|Score|Description|Also appears in|
-|-----|----|---------|-----|-----------|---------------|
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 
 
 
