@@ -2,6 +2,7 @@
 
 ![](http://i.imgur.com/zxmFTK6.png)
 
+
 _Visual graph of the narrative structure in Gunbird_
 
 ### Characters
