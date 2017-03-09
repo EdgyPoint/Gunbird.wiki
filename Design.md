@@ -31,10 +31,10 @@ In the 1-player version, each character has two different endings, one for each 
 |__Character__|__First Wish__|__Second Wish__|
 |---------|----------|-----------|  
 |Marion|To become the greatest magician ever|While Marion is unconscious, Pomme-Pomme tells his wish: to become the king of the universe|
-|Ash|To have the greatest head in the world|A Glamorous woman with long hair|
+|Ash|He wishes to have the greatest head in the world. To satisfy his wish, Atler changes his hair into strange hair shapes|A Glamorous woman with long hair. Atler transforms himself into a woman. |
 |Tetsu|To bring back to life his young lover, who died 40 years ago|To have a younger body again|
 |Valnus|To make his country, Russia, the greatest country in the world|To become human|
-|Yuan Nang|She makes Atler her follower|She Kills Atler and becomes the mirror guardian|
+|Yuan Nang|She laughs at Atler for its weakness and decides to make him her follower and apprentice.|She Kills Atler and becomes the mirror guardian|
 
 ## Level Analysis
 
