@@ -2,6 +2,8 @@
 
 ![](http://i.imgur.com/zxmFTK6.png)
 
+_Visual graph of the narrative structure in Gunbird_
+
 ### Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
