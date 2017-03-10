@@ -36,7 +36,7 @@ Code:
 ![](http://i.imgur.com/NhabI1F.png)
 
 
-Art && Design:
+Art & Design:
 * Joel Cabaco Pérez
 * Github: [[Dynamiczero99|https://github.com/dynamiczero99]]
 
