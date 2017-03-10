@@ -17,7 +17,7 @@ The game features a cast of five characters in scrolling levels with a variety o
 ## Wiki Contents
 * [[General Analysis|General Analysis]]  
 * [[Design|Design]]  
-* [[User interface (UI)|UI]]  
+* [[User Interface|User Interface]]  
 * [[Audio|Audio]]  
 * [[Art|Art]]
 
