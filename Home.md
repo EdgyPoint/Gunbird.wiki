@@ -40,10 +40,10 @@ Art && Design:
 * Joel Cabaco Pérez
 * Github: [[Dynamiczero99|https://github.com/dynamiczero99]]
 
-![](http://i.imgur.com/khWRcHc.png)
+![](http://i.imgur.com/WB4XEoy.png)
 
 Quality Assurance:
 * Lorién Portella López
 * Github: [[Witiza|https://github.com/Witiza]]
 
-![](http://i.imgur.com/WB4XEoy.png)
+![](http://i.imgur.com/khWRcHc.png)
