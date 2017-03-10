@@ -67,9 +67,11 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Tetsu-Yuan Nang|THey become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
 |Tetsu-Valnus|Tetsu wishes to transform Valnus into a human (expecting him to be handsome)
 |Valnus-Yuan Nang|Yuan wishes to be the strongest person in the world and, after that, hits Valnus|
-
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 ## Level Analysis
+
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 ### Enemies
 #### Castle level
@@ -88,6 +90,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
 |![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|  |
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|
@@ -107,7 +110,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|
 |![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|
 |![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|
-
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 #### Village Level
 |Image|Name|HitPoints|Score|Description|
@@ -127,6 +130,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|
 |![](http://i.imgur.com/lZPaImZ.png)|Boss Part: Railbot Arms|77|2,000|
 |![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 
 #### Sea level
@@ -147,12 +151,14 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
 |![](http://i.imgur.com/EgrLMXc.png)|Boss Part: Pterodactile Wing|  |4,000|
 |![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|  |0|
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 
 #### Mine Level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 
 
@@ -160,8 +166,11 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 ## Gameplay
+
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
 
 ### Controls
 ![](http://i.imgur.com/zCuCNvj.png)
@@ -169,3 +178,4 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 The Gunbird arcade cabinet has a stick and 3 buttons for each player. The stick controls the movement of the character, as usual in shoot 'em ups. The "FIRE" button, in red, fires the character's main shot, "BOMB" button, in yellow, fires a bomb if the player has any, and the white button, "START", is used to start the game and to skip cutscenes. If player one is currently playing, player two can hit his "START" button to enter the game, if there are any coins left.
 
 In the Sega Saturn version, the player moves the character with the controller's D-Pad, fires with "A" and uses the bomb with "B". The "START" button is the own START button of the controller. In the PlayStation and PlayStation 2 versions, the player moves the character either with the D-Pad or with the left stick of the Dualshock controller, fires with "X", uses the bomb with "◻". As in the Saturn, start buttons are the same.
+###### [back to index](https://github.com/EdgyPoint/Project-1/wiki/Design#index)
