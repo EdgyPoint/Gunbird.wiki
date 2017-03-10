@@ -27,14 +27,23 @@ Management:
 * Cristian Palos Lasala  
 * Github: [[Kistofe|https://github.com/kistofe]]
 
+![](http://i.imgur.com/AZKuqnw.png)
+
 Code:
 * Jaume Surís Valhondo  
 * Github: [[Farmak09|https://github.com/Farmak09]]
+
+![](http://i.imgur.com/NhabI1F.png)
+
 
 Art && Design:
 * Joel Cabaco Pérez
 * Github: [[Dynamiczero99|https://github.com/dynamiczero99]]
 
+![](http://i.imgur.com/khWRcHc.png)
+
 Quality Assurance:
 * Lorién Portella López
 * Github: [[Witiza|https://github.com/Witiza]]
+
+![](http://i.imgur.com/WB4XEoy.png)
