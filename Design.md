@@ -1,4 +1,4 @@
-## Index
+### Index
 * 1-[Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#characters)
 * 1.1-[Playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters)
 * 1.2-[Non-playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)
