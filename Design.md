@@ -10,6 +10,7 @@
 * 3.1.3-[Village level](https://github.com/EdgyPoint/Project-1/wiki/Design#village-level)
 * 3.1.4-[Sea level](https://github.com/EdgyPoint/Project-1/wiki/Design#sea-level)
 * 3.1.5-[Mine level](https://github.com/EdgyPoint/Project-1/wiki/Design#mine-level)
+* 3.2-[Items](https://github.com/EdgyPoint/Project-1/wiki/Design#items)
 * 4-[Gameplay](https://github.com/EdgyPoint/Project-1/wiki/Design#gameplay)
 * 4.1-[Controls](https://github.com/EdgyPoint/Project-1/wiki/Design#controls)
 
