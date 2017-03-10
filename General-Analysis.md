@@ -1,3 +1,9 @@
+### Index
+* 1-[History of the game](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#history-of-the-game)
+* 1.1-[Mobile Light Force](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#mobile-light-force)
+* 2-[Technical profile](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#technical-profile)
+* 3-[Genre](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#genre)
+
 ## History of the game
 Gunbird was _Psikyo's_ second shoot 'em up like game. It was originally published in Japanese arcades in 1994 and released a year later for the Sega Saturn and Playstation platforms through ports published by the Japaneses company _Atlus_. The ports included some new features missing in the Arcade version such as a fully animated opening movie or checkpoints to save your progress.
 
