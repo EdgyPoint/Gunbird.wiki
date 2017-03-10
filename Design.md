@@ -1,3 +1,8 @@
+|Index|
+|-----|
+|* [Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#characters)|
+|* |
+|* 
 ## Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
