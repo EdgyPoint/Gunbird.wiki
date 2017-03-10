@@ -1,0 +1,1 @@
+All the information in this Github wiki was gathered by Edgypoint and the rest of the teams working in Gunbird for Project 1. All data is free to use, as in Edgypoint we think that it will make it easier for people who are working in anything related with Gunbird.
