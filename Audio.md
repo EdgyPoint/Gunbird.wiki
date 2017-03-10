@@ -36,6 +36,7 @@ The main sound effects of the game are:
 
 ### Voices
 Gunbird's character have dubbed voices that play when some specific actions take place.
+
 - Coin (Credit Inserted): It's Marion's voice saying "Gunbird!"
 - 
 - 
