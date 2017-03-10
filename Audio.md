@@ -1,5 +1,8 @@
 ### Index
-* 1-[Music]()
+* 1-[Music](https://github.com/EdgyPoint/Project-1/wiki/Audio#music)
+* 2-[Sound Effects](https://github.com/EdgyPoint/Project-1/wiki/Audio#sound-effects)
+* 2.1-[Voices](https://github.com/EdgyPoint/Project-1/wiki/Audio#voices)
+* 3-[Download Links](https://github.com/EdgyPoint/Project-1/wiki/Audio#download-links)
 
 ## Music
 The Original Soundtrack of Gunbird consists of the following songs:
@@ -72,7 +75,7 @@ Gunbird's character have dubbed voices that play when some specific actions take
 - 130: Yuan-Nang Charged Attack
 - 131: Tetsu Charged Attack
 
-### Download Links
+## Download Links
 * [Music](https://github.com/EdgyPoint/Project-1/tree/master/Audio/Music)
 * [SFX](https://github.com/EdgyPoint/Project-1/tree/master/Audio/SFX)
 * [Voices](https://github.com/EdgyPoint/Project-1/tree/master/Audio/Voices)
