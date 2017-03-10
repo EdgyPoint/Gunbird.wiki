@@ -1,8 +1,18 @@
-|Index|
-|-----|
-|* [Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#characters)|
-|* |
-|* 
+Index
+* ---[Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#characters)
+* --[Playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters)
+* --[Non-playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)
+* ---[Narrative Structure](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure)
+* ---[Level Analysis](https://github.com/EdgyPoint/Project-1/wiki/Design#level-analysis)
+* --[Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies)
+* -[Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
+* -[Jungle level](https://github.com/EdgyPoint/Project-1/wiki/Design#jungle-level)
+* -[Village level](https://github.com/EdgyPoint/Project-1/wiki/Design#village-level)
+* -[Sea level](https://github.com/EdgyPoint/Project-1/wiki/Design#sea-level)
+* -[Mine level](https://github.com/EdgyPoint/Project-1/wiki/Design#mine-level)
+* ---[Gameplay](https://github.com/EdgyPoint/Project-1/wiki/Design#gameplay)
+* --[Controls](https://github.com/EdgyPoint/Project-1/wiki/Design#controls)
+
 ## Characters
 In Gunbird we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot. 
 
