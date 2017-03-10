@@ -37,4 +37,19 @@ The main sound effects of the game are:
 ### Voices
 Gunbird's character have dubbed voices that play when some specific actions take place.
 
-- Coin (Credit Inserted): It's Marion's voice saying "Gunbird!"
+- 101: Coin (Credit Inserted): It's Marion's voice saying "Gunbird!".
+- 102: Ash Selected/Restart
+- 103: Marion Selected/Restart
+- 104: Valnus Selected/Restart
+- 105: Yuan-Nang Selected/Restart
+- 106: Tetsu Selected/Restart
+- 107:
+- 108:
+- 109:
+- 110:
+- 111:
+- 112:
+- 113:
+- 113:
+- 113:
+- 113:
