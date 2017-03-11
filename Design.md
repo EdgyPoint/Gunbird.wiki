@@ -119,14 +119,14 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|Doesn't aim at you. Shoots bullets in both diagonals at steady pace.|
-|![](http://i.imgur.com/EwSlCzH.png)|Chimney Cannon|10|200|
-|![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|
+|![](http://i.imgur.com/EwSlCzH.png)|Chimney Cannon|10|200|Shoot aiming both your left and right.|
+|![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|Shoots twice at you.|
 |![](http://i.imgur.com/drHoFmT.png)|The Trump Robot Trio|116 each|6,000 each|Same patterns as when found alone but with more health.|
-|![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|
-|![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|
-|![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|
-|![](http://i.imgur.com/lZPaImZ.png)|Boss Part: Railbot Arms|77|2,000|
-|![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|
+|![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|Each shoots twice towards you.|
+|![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|Constantly shoots to you.|
+|![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|Each shoots towards you.|
+|![](http://i.imgur.com/lZPaImZ.png)|Boss Part: Railbot Arms|77|2,000|Moves forward to shoot in all directions.|
+|![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|Multiple patterns interleaved. Constant two-bullet shoots, constant two and three- bullet shoots.|
 
 
 #### Sea level
