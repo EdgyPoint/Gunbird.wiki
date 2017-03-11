@@ -37,6 +37,7 @@ What looks like a classic European village is the scenario of this level. It's f
 
 ###Sea
 ![](http://i.imgur.com/8eXB9Zm.png)
+
 The sea level takes place over aome unknown sea or ocean. During the level, the character goes over some rocks that emerge from the water, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s boats, ship docks and control towers. The enemies in this level are all adapted to work on acquatic environments, for example regular Turrets have water engines in this level. The boss in this level is a big ship with many different parts and turrets. When the ship is destroyed, by eliminating the two poles, a giant pterodactyle-looking robot will eject from the ship's prow.
 
 ###Mine
