@@ -20,4 +20,9 @@ In this screen, the five characters of the game are shown on the bottom of the s
 ##Game HUD
 ![](http://i.imgur.com/Shon0mt.png)
 
-The game HUD displays the data of Player 1 in the left of the screen and the one of Player 2 in the right. Each player's data consists of the score, shown on the top of the screen. Under the score is the 
+The game HUD displays the data of Player 1 in the left of the screen and the one of Player 2 in the right. Each player's data consists of the score, shown on the top of the screen. Under the score is the current amount of lives the player has left. Upon dying, the player will lose a life. On the bottom of the screen there is the amount of bombs each player currently has. If only one person is playing, on the top-right corner it will appear "INSERT COIN" if there isn't credit available, or "START" if there is, and on the bottom-right corner the Credit that is available is displayed.
+
+##Game Over Screen
+![](http://i.imgur.com/7awBQLY.png)
+
+When the player hasn't got any extra lives left, it will be a Game Over and this screen will show up. It will endarken the scenario and characters and show a "GAME OVER" message, and below it "CONTINUE?" and a counter. Also on the bottom of the screen the current credit will be shown. If the timer expires and the player hasn't hit START, the game will return to the [Looping Cutscene](https://github.com/EdgyPoint/Project-1/wiki/User-Interface/_edit#looping-cutscene).
