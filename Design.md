@@ -167,11 +167,11 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown*|5,000|
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown*|5,000|
 |![](http://i.imgur.com/DQWVfz8.png) ![](http://i.imgur.com/zWxY299.png) ![](http://i.imgur.com/MOVdvLz.png)|The Trump Trio turrets|40|1,000|Two different patterns. double penta-directional shot, and double multi-directional shots.|
-|![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
-|![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|
-|![](http://i.imgur.com/LHuLJXY.png)|Boss: Twin Small Totems|Unknown*|7,000|
-|![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*|10,000| 
-|![](http://i.imgur.com/TwUFU2I.png)|Boss Part: Totem Cubes|20|500| |
+|![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket|Unknown*|Unknown*|Steady multi-directional shots.|
+|![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|Two attack patterns. constant single-bullet shots, and double multi-directional shots.|
+|![](http://i.imgur.com/LHuLJXY.png)|Boss: Twin Small Totems|Unknown*|7,000|Two attack patterns each. constant single-bullet shots, and triple multi-directional shots.|
+|![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*|10,000|Three attack patterns. eight triple-shots, constant triple-shots, and shots four flying rotating cubes.| 
+|![](http://i.imgur.com/TwUFU2I.png)|Boss Part: Flying Rotating Cubes|20|500| |
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
