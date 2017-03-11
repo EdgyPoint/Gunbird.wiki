@@ -78,13 +78,14 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
 |![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|Shoots 4 bullets evey time. Two aim at your left and two at your right.|
 |![](http://i.imgur.com/NHRzq58.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
-|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
-|![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|
+|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot.|
+|![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you.|
 |![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
 |![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|
 |![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|
-|![](http://i.imgur.com/WGgfPNk.png)|Flying Gunner Robot|8|400|
+|![](http://i.imgur.com/WGgfPNk.png)|Flying Gunner Robot|8|400|Shoots one bullet aiming at you.|
+
 
 #### Castle level
 |Image|Name|HitPoints|Score|Description|
@@ -103,7 +104,6 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|
 |![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|
 |![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400
-|![](http://i.imgur.com/jQzHTjr.png)|The Trump Airship|19|500|
 |![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|
 |![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|
 |![](http://i.imgur.com/a6keEm6.png)|Boss Part: Fortress "Feet"|70|2,000|
@@ -113,18 +113,14 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|
 |![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|
 
+
 #### Village Level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/jUqNxhF.png)|Trump Airship|19|500|Description in:  
-|![](http://i.imgur.com/eJavybZ.png)|Rotating Turret|2|500|
-|![](http://i.imgur.com/vOkgYTU.png)|Heavy Armored Robot|87|4,000|
 |![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|Doesn't aim at you. Shoots bullets in both diagonals at steady pace.|
-|![](http://i.imgur.com/eGca9C1.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/EwSlCzH.png)|Chimney Cannon|10|200|
 |![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|
-|![](http://i.imgur.com/fZ1MX3x.png)|Turretcopter|1|200|
-|![](http://i.imgur.com/drHoFmT.png)|The Trump Robot Trio|116 each|6,000 each|
+|![](http://i.imgur.com/drHoFmT.png)|The Trump Robot Trio|116 each|6,000 each|Same patterns as when found alone but with more health.|
 |![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|
 |![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|
 |![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|
@@ -135,15 +131,11 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Sea level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/XhjdnwB.png)|Trump Airship|19|500|
-|![](http://i.imgur.com/apdiAYf.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|
 |![](http://i.imgur.com/oIRlKHS.png)|Turret Tower|48|2,000|
 |![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|
 |![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|
-|![](http://i.imgur.com/JjKqhxP.png)|Flying Gunner Robot|8|400|
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
-|![](http://i.imgur.com/nv0XBiF.png)|Turretcopter|1|200|
 |![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|0|
@@ -155,31 +147,21 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Mine Level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/JAAjv2m.png)|Trump Airship|19|500|
-|![](http://i.imgur.com/rpJViVR.png)|Turretcopter|1|200|
-|![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|
 |![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|
 |![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|
-|![](http://i.imgur.com/Tc0ve8c.png)|Flying Gunner Robot|4|400|
-|![](http://i.imgur.com/LKTZWL1.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|
 |![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|
 |![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000
 |![](http://i.imgur.com/VRH7EQ2.png)|Boss: Flying Core|469|15,000|
 |![](http://i.imgur.com/EH5wtKy.png)|Boss Part: Flying Bomb|4|500|
 
+
 #### Ruins level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/nv0XBiF.png)|Turretcopter|1|200|
-|![](http://i.imgur.com/JAAjv2m.png)|Trump Airship|19|500|
-|![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|
 |![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|
-|![](http://i.imgur.com/YcVKDsG.png)|Claude's Ground Robot|86|6,000|
-|![](http://i.imgur.com/lzQMABi.png)|Heavy Armored Robot|87|4,000|
-|![](http://i.imgur.com/LKTZWL1.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown|Unknown|
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown|Unknown|
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown|Unknown|
@@ -187,6 +169,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1| | |
 |![](http://i.imgur.com/LHuLJXY.png)|Boss: Flying Totems| | |
 |![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|
+
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
@@ -198,7 +181,6 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/HbLNaz8.png)|Midboss 2 Part: Pilar|33|2,000| |
 |![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin| | | |
 |![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Flame Skull| | | |
-
 
 
 #### Atler's level
