@@ -180,11 +180,22 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown|Unknown|
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown|Unknown|
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown|Unknown|
-|![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket|-|-|
+|![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
+|![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1| | |
+|![](http://i.imgur.com/LHuLJXY.png)|Boss: Flying Totems| | |
+|![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
+|![](http://i.imgur.com/0DjFcCh.png)|Self Defense Weak Pilars|8|1,000|
+|![](http://i.imgur.com/6eSaPr6.png)|Midboss 1: Self Defense Pilars| | |
+|![](http://i.imgur.com/AMNenAa.png)|Red Flying Mines|10|800| |
+|![](http://i.imgur.com/4doSXqJ.png)|Shooting Wall| | | |
+|![](http://i.imgur.com/HbLNaz8.png)|Midboss 2 Part: Pilar|33|2,000| |
+|![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin| | | |
+|![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Flame Skull| | | |
+
 
 
 #### Atler's level
