@@ -45,10 +45,10 @@ What looks like a classic European village is the scenario of this level. It's f
 ![](http://i.imgur.com/0aHwXyh.png)
 
 ###Sanctuary
-
+![](http://i.imgur.com/rNnP9FQ.png)
 
 ###Atler
-
+![](http://i.imgur.com/D56lOSB.png)
 
 
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
