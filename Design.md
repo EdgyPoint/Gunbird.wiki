@@ -234,7 +234,7 @@ Each of the five [main characters](https://github.com/EdgyPoint/Project-1/wiki/D
 
 Note: When firing more than one projectile, they count as one only projectile. So, for instance, Marion's double shot when having one power up will count as one projectile, or all of Valnus' shots.
 
-When defeating Atler, a dialogue between the character/s and the Mirror Guardian will take place, and 
+When defeating Atler, a dialogue between the character/s and the Mirror Guardian will take place, and if there is only one player, he/she must choose between two options, which will trigger each of the character's endings.
 
 ### Controls
 ![](http://i.imgur.com/zCuCNvj.png)
