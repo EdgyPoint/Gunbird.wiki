@@ -176,16 +176,16 @@ List of enemies that appear in more than one level.
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/0DjFcCh.png)|Self Defense Weak Pilars|8|1,000|
-|![](http://i.imgur.com/6eSaPr6.png)|Midboss 1: Self Defense Pilars|211|2,000|
-|![](http://i.imgur.com/AMNenAa.png)|Red Flying Mines|10|800| |
-|![](http://i.imgur.com/4doSXqJ.png)|Shooting Wall| | | |
-|![](http://i.imgur.com/HbLNaz8.png)|Midboss 2 Part: Pilar|33|2,000| |
-|![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin|60|0| |
-|![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Second Form|137|8,000| |
-|![](http://i.imgur.com/6MKlBDS.png)|Midboss 2 Part: Flying Blue Orbs|2|300| |
-|![](http://i.imgur.com/5o81x6w.png)|Ground Shooting Thing|12|800| |
-|![](http://i.imgur.com/NOoF13L.png)|Mayan Dragon Head|Unknown*|5,200| |
+|![](http://i.imgur.com/0DjFcCh.png)|Self Defense Weak Pilars|8|1,000|Steady single-bullet shots.|
+|![](http://i.imgur.com/6eSaPr6.png)|Midboss 1: Self Defense Pilars|211|2,000|Several attack patterns. sigle steady shots, multi-directional shots, double multi-directional shots, fast double attack, and simultany multidirectional and double aimed shots.|
+|![](http://i.imgur.com/AMNenAa.png)|Red Flying Mines|10|800|Steady single shots, when killed, multi-directional shots.|
+|![](http://i.imgur.com/4doSXqJ.png)|Shooting Wall| | |Two tri-directional shots.|
+|![](http://i.imgur.com/HbLNaz8.png)|Midboss 2 Part: Pilar|33|2,000|Two patterns. Single aimed shot, and qudra-directional shot.|
+|![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin|60|0|Structure.|
+|![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Second Form|137|8,000|Steady pattern of two tri-directional shots, two bi-directional shots and two quadra-directional shots.|
+|![](http://i.imgur.com/6MKlBDS.png)|Midboss 2 Part: Flying Blue Orbs|2|300|Single aimed shot. All shoot at the same time.|
+|![](http://i.imgur.com/5o81x6w.png)|Ground Shooting Thing|12|800|Single bullet shot.|
+|![](http://i.imgur.com/NOoF13L.png)|Mayan Dragon Head|Unknown*|5,200|Steady tri and quadra-directional shots.|
 |![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900| |
 |![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown* | |
 |![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Hairy sphere|Unknown*|10,000|
