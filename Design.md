@@ -209,3 +209,5 @@ Note: When firing more than one projectile, they count as one only projectile. S
 The [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) arcade cabinet has a stick and 3 buttons for each player. The stick controls the movement of the character, as usual in shoot 'em ups. The "FIRE" button, in red, fires the character's main shot, "BOMB" button, in yellow, fires a bomb if the player has any, and the white button, "START", is used to start the game and to skip cutscenes. If player one is currently playing, player two can hit his "START" button to enter the game, if there are any coins left.
 
 In the Sega Saturn version, the player moves the character with the controller's D-Pad, fires with "A" and uses the bomb with "B". The "START" button is the own START button of the controller. In the PlayStation and PlayStation 2 versions, the player moves the character either with the D-Pad or with the left stick of the Dualshock controller, fires with "X", uses the bomb with "◻". As in the Saturn, start buttons are the same.
+
+### Difficulty
