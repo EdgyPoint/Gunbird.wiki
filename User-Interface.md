@@ -4,6 +4,7 @@
 3. [Character Selection](https://github.com/EdgyPoint/Project-1/wiki/User-Interface/_edit#character-selection)
 4. [Game HUD](https://github.com/EdgyPoint/Project-1/wiki/User-Interface/_edit#game-hud)
 5. [Game Over Screen](https://github.com/EdgyPoint/Project-1/wiki/User-Interface/_edit#game-over-screen)
+6. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/User-Interface#sprites)
 
 ##Looping Cutscene
 ![](http://i.imgur.com/FaXRzlC.png) ![](http://i.imgur.com/OvWtbh1.png) ![](http://i.imgur.com/096FeAB.png) ![](http://i.imgur.com/G6oaIXH.png) ![](http://i.imgur.com/ClRkgil.png) ![](http://i.imgur.com/2TmyDVc.png) ![](http://i.imgur.com/oRlh1iy.png) ![](http://i.imgur.com/6IeXqXG.png) ![](http://i.imgur.com/Bg8clni.png) ![](http://i.imgur.com/RUvoVUO.png)
