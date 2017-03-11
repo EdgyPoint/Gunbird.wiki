@@ -141,8 +141,8 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
 |![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|
-|![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|0|
-|![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
+|![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|5,000|
+|![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|10,000|
 |![](http://i.imgur.com/EgrLMXc.png)|Boss Part: Pterodactile Wing|160|4,000|
 |![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|373|10,000|
 
