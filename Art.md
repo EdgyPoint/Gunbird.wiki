@@ -5,6 +5,11 @@
   - 3.1 [Castle](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#castle)
   - 3.2 [Jungle](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#jungle)
   - 3.3 [Village](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#village)
+  - 3.4 [Sea](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#sea)
+  - 3.5 [Mine](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#mine)
+  - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#ruins)
+  - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#sanctuary)
+  - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#atler)
 
 ##Mood Analysis
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
@@ -68,7 +73,7 @@ The sanctuary looks similar to the ruins in color tones, but it looks much more 
 * A big ball with an eye and a mouth.
 * A robot-like creature.
 * A big flying fish.
-* Also a big ball, called Miquel Vasovsqui, bust just with an eye and what looks like hair. 
+* Also a big ball, bust just with an eye and what looks like hair. 
 
 When the first phase of the boss is killed, it will morph into one of these:
 
