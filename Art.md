@@ -38,7 +38,7 @@ The castle level is the most colorful level, it has a lot of grey for the stone 
 
 The ambientation of this level is a jungle which is full of [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s war machines. The scenario is very dynamic in this level because, as the player moves forward, chunks of the jungle will move to the sides and open, revealing what's behind them, which usually are enemies. This level's boss is a red, big mobile fortress armored with lots of guns, and on its second phase it will use some helixes to fly up and start moving.
 
-In the jungle level, the main colors
+In the jungle level, the main colors are green, for the trees, and brown for the ground and the wooden cottages. Also, the boss in the level has a dark orange, almost red color, which does a really good contrast with the rest of the level.
 
 ###Village
 ![](http://i.imgur.com/BVqu9cQ.png)
