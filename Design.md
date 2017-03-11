@@ -74,6 +74,8 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 
 ### Enemies
 #### Common Enemies
+List of enemies that appear in more than one level.
+
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
