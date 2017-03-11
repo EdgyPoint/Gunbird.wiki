@@ -1,3 +1,11 @@
+### Index
+1. [Mood Analysis](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#history-of-the-game)
+2. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#technical-profile)
+3. [Level Art](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#genre)
+  - 3.1. [Castle]
+  - 3.2. [Jungle]
+  - 3.3. [Village]
+
 ##Mood Analysis
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
 
