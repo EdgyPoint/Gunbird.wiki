@@ -174,20 +174,30 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/MOVdvLz.png)|Midboss Part: The Boss Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|
-|![](http://i.imgur.com/LHuLJXY.png)|Boss: Flying Totems|Unknown*|7,000|
+|![](http://i.imgur.com/LHuLJXY.png)|Boss: Twin Small Totems|Unknown*|7,000|
 |![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*|10,000| 
-
+|![](http://i.imgur.com/TwUFU2I.png)|Boss Part: Totem Cubes|20|500| |
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/0DjFcCh.png)|Self Defense Weak Pilars|8|1,000|
-|![](http://i.imgur.com/6eSaPr6.png)|Midboss 1: Self Defense Pilars| | |
+|![](http://i.imgur.com/6eSaPr6.png)|Midboss 1: Self Defense Pilars|211|2,000|
 |![](http://i.imgur.com/AMNenAa.png)|Red Flying Mines|10|800| |
 |![](http://i.imgur.com/4doSXqJ.png)|Shooting Wall| | | |
 |![](http://i.imgur.com/HbLNaz8.png)|Midboss 2 Part: Pilar|33|2,000| |
-|![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin| | | |
-|![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Flame Skull| | | |
+|![](http://i.imgur.com/TAWSn0P.png)|Midboss 2 Coffin|60|0| |
+|![](http://i.imgur.com/LPn1frx.png)|Midboss 2 Second Form|137|8,000| |
+|![](http://i.imgur.com/6MKlBDS.png)|Midboss 2 Part: Flying Blue Orbs|2|300| |
+|![](http://i.imgur.com/5o81x6w.png)|Ground Shooting Thing|12|800| |
+|![](http://i.imgur.com/NOoF13L.png)|Mayan Dragon Head|Unknown*|5,200| |
+|![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900| |
+|![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown* | |
+|![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Sphere with eye form|Unknown*|10,000|
+|![](http://i.imgur.com/Ru5GklC.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
+|![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
+|![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
+|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*| | |
 
 
 #### Atler's level
