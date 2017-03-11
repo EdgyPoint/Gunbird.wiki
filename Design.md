@@ -193,11 +193,11 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/NOoF13L.png)|Mayan Dragon Head|Unknown*|5,200| |
 |![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900| |
 |![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown* | |
-|![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Sphere with eye form|Unknown*|10,000|
+|![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Hairy sphere|Unknown*|10,000|
 |![](http://i.imgur.com/Ru5GklC.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
 |![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
 |![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
-|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*| | |
+|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*| |10,000|
 
 
 #### Atler's level
@@ -213,6 +213,8 @@ List of enemies that appear in more than one level.
 
 ## Gameplay
 The player plays the game using 3 mechanics: moving, shooting and firing bombs. The character's movement is 8-directional, which means that it's restricted to moving up, down, left, right, and diagonally.
+
+The game has eight levels: Mine, Jungle, Castle, Village, Sea, Ruins, Sanctuary and Atler. From those eight, the player can only play seven levels per run. The first four levels of the game will be randomly chosen from Mine, Jungle, Castle, Village and Sea. On each level, the player will get a part of the Magic Mirror upon completing it. After obtaining the four parts of the mirror, the player will access the Ruins, then the Sanctuary, and finally Atler's level
 
 When the player hits the shoot button once, a 4-shot barrage is fired. If the button is repeatedly pressed, shot barrages will connect and the character will shoot constantly. Also, if the shoot button is pressed for some seconds, the character will charge up, and perform a powerful attack upon button release, that deals much more damage than single hits. During the levels, enemies or other destroyable structures (like cottages, castle parts, pillars, statues...) may drop PowerUps. These PowerUps will be taken by the player if he touches them, and will upgrade the character's main shooting (but the charged shot stays the same). At 3 PowerUps taken, the character will get to its maximum shooting power, and if more PowerUps are taken they will give 2,000 score points instead.
 
