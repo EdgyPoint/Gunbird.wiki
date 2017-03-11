@@ -171,7 +171,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|Two attack patterns. constant single-bullet shots, and double multi-directional shots.|
 |![](http://i.imgur.com/LHuLJXY.png)|Boss: Twin Small Totems|Unknown*|7,000|Two attack patterns each. constant single-bullet shots, and triple multi-directional shots.|
 |![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*|10,000|Three attack patterns. eight triple-shots, constant triple-shots, and shots four flying rotating cubes.| 
-|![](http://i.imgur.com/TwUFU2I.png)|Boss Part: Flying Rotating Cubes|20|500| |
+|![](http://i.imgur.com/TwUFU2I.png)|Boss Part: Totem Cubes|20|500| |
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
@@ -197,6 +197,14 @@ List of enemies that appear in more than one level.
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
+|![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500| |
+|![](http://i.imgur.com/erKp3xV.png)|Sarcophagus|78|2,000|Structure.|
+|![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000| |
+|![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |
+|![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3| | |
+|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Machine Gun| | |
+|!
+
 
 ### Items
 |Image|Name|Description|
