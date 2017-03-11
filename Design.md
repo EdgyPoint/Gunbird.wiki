@@ -194,7 +194,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900| |
 |![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown* | |
 |![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Hairy sphere|Unknown*|10,000|
-|![](http://i.imgur.com/Ru5GklC.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
+|![](http://i.imgur.com/G0IdhgF.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
 |![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
 |![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
 |![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*|10,000| |
