@@ -78,16 +78,16 @@ List of enemies that appear in more than one level.
 
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
-|![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|Shoots 4 bullets evey time. Two aim at your left and two at your right.|
-|![](http://i.imgur.com/NHRzq58.png) ![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
-|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot.|
-|![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you.|
-|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|Two diferent patterns. Doble forward shoot and double multi-diectional shoot.|
-|![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|
-|![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|
-|![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|
-|![](http://i.imgur.com/WGgfPNk.png)|Flying Gunner Robot|8|400|Shoots one bullet aiming at you.|
+|![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second. Appears in: Mine, Castle, Village, Sea and Jungle.|
+|![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|Shoots 4 bullets evey time. Two aim at your left and two at your right. Appears in: Castle, Village and Jungle.|
+|![](http://i.imgur.com/NHRzq58.png) ![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet. Appears in Mine, Castle, Village and Sea.|
+|![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot. Appears in Mine, Castle, Village and Sea.|
+|![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you. Appears in Mine, Castle and Jungle|
+|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|Two diferent patterns. Doble forward shoot and double multi-diectional shoot. Appears in Castle and Jungle.|
+|![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|Appears in Village and Jungle.|
+|![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|Appears in Sea and Village.|
+|![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|Appears in Village and Jungle.|
+|![](http://i.imgur.com/WGgfPNk.png)|Flying Gunner Robot|8|400|Shoots one bullet aiming at you. Appears in Village and Sea.|
 
 
 #### Castle level
