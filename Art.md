@@ -10,6 +10,7 @@
   - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/#ruins)
   - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/#sanctuary)
   - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/#atler)
+  - 3.9 [Level backgrounds](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-backgrounds)
 
 ##Mood Analysis
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
