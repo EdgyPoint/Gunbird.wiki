@@ -83,7 +83,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/NHRzq58.png) ![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet. Appears in Mine, Castle, Village and Sea.|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot. Appears in Mine, Castle, Village and Sea.|
 |![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you. Appears in Mine, Castle and Jungle|
-|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|Two diferent patterns. Doble forward shoot and double multi-diectional shoot. Appears in Castle and Jungle.|
+|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|Two diferent patterns. Doble forward shot and double multi-diectional shot. Appears in Castle and Jungle.|
 |![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|Appears in Village and Jungle.|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|Appears in Sea and Village.|
 |![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|Appears in Village and Jungle.|
@@ -98,24 +98,23 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|Shoots two bullets at steady pace.|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|Structure.|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| 0 |Structure. Only gives Coins.|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|0| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|0| Three different patterns. Steady multi-bullet shots aimed at you, full round multi-bullet shots, steady tri-directional shots.|
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|25,000 |Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|Diagonal movements, one-bullet shoots.|
+|![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|Diagonal movements, one-bullet shots.|
 |![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|Structure that covers things.|
-|![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400|Multiple double shoots.|
-|![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|Simple shoots.|
+|![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400|Multiple double shots.|
+|![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|Simple shots.|
 |![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|Shoots one bullet forward, backward and sideways.|
 |![](http://i.imgur.com/a6keEm6.png)|Boss Part: Fortress "Feet"|70|2,000|Shoots two bullets twice and one bullet twice.|
-|![](http://i.imgur.com/LlcyFra.png)|Boss Part: Fortress Side Guns|25|1,000|Multiple double shoots.|
+|![](http://i.imgur.com/LlcyFra.png)|Boss Part: Fortress Side Guns|25|1,000|Multiple double shots.|
 |![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|Multiple tri-directional attack.|
-|![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|Multi-directional shoots.|
+|![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|Multi-directional shots.|
 |![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|Doesn't shoot.|
-|![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|Two different patterns. Fast single bullet shoot, and five Penta-directonal shoots.|
-
+|![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|Two different patterns. Fast single bullet shot, and five Penta-directonal shots.|
 
 #### Village Level
 |Image|Name|HitPoints|Score|Description|
@@ -125,11 +124,10 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|Shoots twice at you.|
 |![](http://i.imgur.com/drHoFmT.png)|The Trump Robot Trio|116 each|6,000 each|Same patterns as when found alone but with more health.|
 |![](http://i.imgur.com/vjhnzgk.png)|Train Turret|30|600|Each shoots twice towards you.|
-|![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|Constantly shoots to you.|
+|![](http://i.imgur.com/LtVLrAf.png)|Train Machine Gun|23|400|Constantly shoots aiming at you.|
 |![](http://i.imgur.com/dUg0gW2.png)|Machine Gun Wagon|150|1,000|Each shoots towards you.|
 |![](http://i.imgur.com/lZPaImZ.png)|Boss Part: Railbot Arms|77|2,000|Moves forward to shoot in all directions.|
-|![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|Multiple patterns interleaved. Constant two-bullet shoots, constant two and three- bullet shoots.|
-
+|![](http://i.imgur.com/GBSmlnp.png)|Boss: Railbot|300|10,000|Multiple patterns interleaved. Constant two-bullet shots, constant two and three bullet shots.|
 
 #### Sea level
 |Image|Name|HitPoints|Score|Description|
@@ -154,12 +152,11 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|Constanly shoots two bullets at you.|
 |![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|Structure. Contains Coins.|
 |![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|Two different patterns. Double shoot forward and multi-directional shoot.|
-|![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|Steady one-bullet shoots.|
-|![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|Two patterns. Same attack pattern as Robot Machineguns, and seldom two-bullet shoots.|
-|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000|Faster then the other part's individual bullet shoots.|
+|![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|Steady one-bullet shots.|
+|![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|Two patterns. Same attack pattern as Robot Machineguns, and seldom two-bullet shots.|
+|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000|Faster then the other part's individual bullet shots.|
 |![](http://i.imgur.com/VRH7EQ2.png)|Boss: Flying Core|469|15,000|Two different patterns. Multi-directional attack, and two forward bullets. Also creates Boss Part: Flying Bomb.|
 |![](http://i.imgur.com/EH5wtKy.png)|Boss Part: Flying Bomb|4|500|Fast and constant linear bullets towards you.|
-
 
 #### Ruins level
 |Image|Name|HitPoints|Score|Description|
@@ -198,7 +195,6 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
 |![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
 |![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*|10,000| |
-
 
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
