@@ -6,17 +6,19 @@
 
 ## Music
 The Original Soundtrack of Gunbird consists of the following songs:
-- [Village](https://www.youtube.com/watch?v=_EWXDtJ_V7Q)
-- [Jungle](https://www.youtube.com/watch?v=XhJroAucSOE)
-- [Castle](https://www.youtube.com/watch?v=WeFRcqFgtyQ)
-- [Sea](https://www.youtube.com/watch?v=UkgM39FmmSE)
-- [Mine](https://www.youtube.com/watch?v=H4vX9P759V4)
-- [Trump A](https://www.youtube.com/watch?v=yfOCAv-P9eI)
-- [Trump B](https://www.youtube.com/watch?v=M67lO_Rjxlw)
-- [Ruins](https://www.youtube.com/watch?v=oNT1fbM4cZ4)
-- [Sanctuary](https://www.youtube.com/watch?v=qw0SdsTwL0I)
-- [Atler](https://www.youtube.com/watch?v=9WtzImPN6ms)
-- [Last](https://www.youtube.com/watch?v=UXjsbvLyBkY)
+- Village
+- Castle
+- Sea
+- Mine
+- Jungle
+- Ruins
+- Sanctuary
+- Atler
+- Trump A
+- Trump B
+
+Each of the songs plays in its respective level, with the exception of soundtracks Trump A and Trump B, which play when the character is facing [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)
+
 
 ## Sound Effects
 The main sound effects of the game are:
@@ -49,31 +51,31 @@ Gunbird's character have dubbed voices that play when some specific actions take
 - 104: Valnus Selected/Restart
 - 105: Yuan-Nang Selected/Restart
 - 106: Tetsu Selected/Restart
-- 107: Ash Bomb
-- 108: Marion Bomb
-- 109: Valnus Bomb
-- 110: Yuan-Nang Bomb
-- 111: Tetsu Bomb
-- 112: Ash Power Up
-- 113: Marion Power Up
-- 114: Valnus Power Up
-- 115: Yuan-Nang Power Up
-- 116: Tetsu Power Up
-- 117: Ash Max Power Up
-- 118: Marion Max Power Up
-- 119: Valnus Max Power Up
-- 120: Yuan-Nang Max Power Up
-- 121: Tetsu Max Power Up
-- 122: Ash Gets Hit
-- 123: Marion Gets Hit
-- 124: Valnus Gets Hit
-- 125: Yuan-Nang Gets Hit
-- 126: Tetsu Gets Hit
-- 127: Ash Charged Attack
-- 128: Marion Charged Attack
-- 129: Valnus Charged Attack
-- 130: Yuan-Nang Charged Attack
-- 131: Tetsu Charged Attack
+- 107: Ash using bomb
+- 108: Marion using bomb
+- 109: Valnus using bomb
+- 110: Yuan-Nang using bomb
+- 111: Tetsu using bomb
+- 112: Ash obtaining Power Up
+- 113: Marion obtaining Power Up
+- 114: Valnus obtaining Power Up
+- 115: Yuan-Nang obtaining Power Up
+- 116: Tetsu obtaining Power Up
+- 117: Ash at max Power Up
+- 118: Marion at max Power Up
+- 119: Valnus at max Power Up
+- 120: Yuan-Nang at max Power Up
+- 121: Tetsu at max Power Up
+- 122: Ash gets hit
+- 123: Marion gets hit
+- 124: Valnus gets hit
+- 125: Yuan-Nang gets hit
+- 126: Tetsu gets hit
+- 127: Ash shoots charged attack
+- 128: Marion shoots charged attack
+- 129: Valnus shoots charged attack
+- 130: Yuan-Nang shoots charged attack
+- 131: Tetsu shoots charged attack
 
 ## Download Links
 * [Music](https://github.com/EdgyPoint/Project-1/tree/master/Audio/Music)
