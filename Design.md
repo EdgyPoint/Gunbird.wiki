@@ -197,7 +197,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/Ru5GklC.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
 |![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
 |![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
-|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*| |10,000|
+|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*|10,000| |
 
 
 #### Atler's level
@@ -214,7 +214,9 @@ List of enemies that appear in more than one level.
 ## Gameplay
 The player plays the game using 3 mechanics: moving, shooting and firing bombs. The character's movement is 8-directional, which means that it's restricted to moving up, down, left, right, and diagonally.
 
-The game has eight levels: Mine, Jungle, Castle, Village, Sea, Ruins, Sanctuary and Atler. From those eight, the player can only play seven levels per run. The first four levels of the game will be randomly chosen from Mine, Jungle, Castle, Village and Sea. On each level, the player will get a part of the Magic Mirror upon completing it. After obtaining the four parts of the mirror, the player will access the Ruins, then the Sanctuary, and finally Atler's level
+The game has eight levels: Mine, Jungle, Castle, Village, Sea, Ruins, Sanctuary and Atler. From those eight, the player can only play seven levels per run. The first four levels of the game will be randomly chosen from Mine, Jungle, Castle, Village and Sea. On each level, the player will get a part of the Magic Mirror upon completing it. After obtaining the four parts of the mirror, the player will access the Ruins, then the Sanctuary, and finally Atler's level, where the final battle of the game will take place.
+
+When playing a level, the camera will move forward (or diagonally in some parts of the Sea and the Ruins) automatically, so the player can't control it. As the character proceeds through the level, many enemies of different kinds will appear and attack the player. Each enemy needs to be hit a certain amount of times to be destroyed, and killing an enemy will achieve score points to the player, which can be seen in the [Game HUD](https://github.com/EdgyPoint/Project-1/wiki/User-Interface#game-hud), and are different for each enemy. Also, there are parts of the scenario that aren't harmful, will achieve score points, and will reveal something hidden behind them, like more enemies, or coins, or drop a [pickup](https://github.com/EdgyPoint/Project-1/wiki/Design#items) (Bombs or Power Ups). If the character gets hit by a bullet, it dies, but it won't die if it collides with an enemy. However, if the character collides with a boss, it will die anyways (to prevent the player from dodging easily some attacks).
 
 When the player hits the shoot button once, a 4-shot barrage is fired. If the button is repeatedly pressed, shot barrages will connect and the character will shoot constantly. Also, if the shoot button is pressed for some seconds, the character will charge up, and perform a powerful attack upon button release, that deals much more damage than single hits. During the levels, enemies or other destroyable structures (like cottages, castle parts, pillars, statues...) may drop PowerUps. These PowerUps will be taken by the player if he touches them, and will upgrade the character's main shooting (but the charged shot stays the same). At 3 PowerUps taken, the character will get to its maximum shooting power, and if more PowerUps are taken they will give 2,000 score points instead.
 
@@ -231,6 +233,8 @@ Each of the five [main characters](https://github.com/EdgyPoint/Project-1/wiki/D
 |Tetsu|**0 PwUps**: Shoots a bullet from each of his flying-bike's machine gun's (one at each side). **1 PwUp**: Each machine gun shoots now 2 bullets, for a total of 4. **2 PwUps**: Each machine gun shots now 4 bullets, and Tetsu's flying-bike also shooots 2 missiles in a straight line in front of him, which will explode upon contact with an enemy. **MaxPower**: At max power, each of the machine guns shoots 5 bullets, for a total of 10, and the missiles' fire rate is doubled|Tetsu's charged attack fires a barrage of 16 missiles, which will act as the missiles fired when at Max Power|When firing a bomb, Tetsu will drop two explosive barrels to the ground, that will create a line of fire that will advance forward until going out of the screen|
 
 Note: When firing more than one projectile, they count as one only projectile. So, for instance, Marion's double shot when having one power up will count as one projectile, or all of Valnus' shots.
+
+When defeating Atler, a dialogue between the character/s and the Mirror Guardian will take place, and 
 
 ### Controls
 ![](http://i.imgur.com/zCuCNvj.png)
