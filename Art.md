@@ -97,7 +97,7 @@ After the red robot, the character will get to the last part of the stone fortre
 
 The final batlle consists on Atler generating different structures with mystic paper, and shooting constantly. Atler creates two big spheres with spikes, a prism, and little birds.
 
-The fortress is a light brown color, which is the predominant one in most part of the level. 
+The sky behind the building is a dark red with blue parts. The fortress is a light brown/orange color, which is the predominant one in most part of the level. The Orange Sentinels and the Red robot contrast a bit with the background, as also does the green prism. Also Atler's hood contrasts a lot with the building's color, as it's a deep blue. In the final battle, the background has a dark blue color and black in the center (as if there was no bottom), and Atler and his paper creations are of an intense yellow and a pale brown, which make them stand out from the background.
 
 ###Level backgrounds
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
