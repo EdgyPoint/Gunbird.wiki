@@ -101,7 +101,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|25,000 |Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
-#### Forest level
+#### Jungle level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|Diagonal movements, one-bullet shoots.|
