@@ -17,7 +17,7 @@ The Original Soundtrack of Gunbird consists of the following songs:
 - Trump A
 - Trump B
 
-Each of the songs plays in its respective level, with the exception of soundtracks Trump A and Trump B, which play when the character is facing [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters).
+Each of the songs plays in its respective level, with the exception of the soundtracks "Trump A" and "Trump B", which play when the character is facing [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters).
 
 
 ## Sound Effects
