@@ -96,7 +96,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|Shoots two bullets at steady pace.|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|Structure.|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| 0 |Structure. Only gives Coins.|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396| | Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|25,000| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347| |Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
 #### Forest level
