@@ -64,7 +64,9 @@ The mine is the most monotonous level. The background is only a plain orange wit
 ###Ruins
 ![](http://i.imgur.com/0aHwXyh.png)
 
+The ruins level starts over the sea, and has great wall made with parallax, that divides the sea and the ruins. The ruins are built on a grassy terrain, and have lots of damaged structures. The level is full of pillars, some of them are regular pillars (probably the pillars of the own ruins), and the other ones have weapons built on top of them by [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters). When the player gets to the end of the level, the ground sinks in and reveals a mayan-looking background. Then [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will appear, each of them mounting their own airship, and attack the player, until the Flying Totem, a big stone head with red eyes, gets into screen and sends them away. When the Flying Totem is destroyed, two smaller totems with black eyes will appear, and when they are destroyed the first totem will come back and transform into a Golden Totem.
 
+This level is a slightly colorful one. It has blue for the sea, grey for the ruins' structure and the first three totems, green for the grass, red for the guns on the pillars, brown for the background when the ruins' floor sinks, and dark yellow for the Golden Totem. However, the tone of the colors is very similar, and with the exception of [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s machines, nothing really stands out from the background.
 
 ###Sanctuary
 ![](http://i.imgur.com/rNnP9FQ.png)
@@ -81,14 +83,14 @@ When the first phase of the boss is killed, it will morph into one of these:
 * A big skull with red eyes.
 * A giant, rotating, realistic-looking tanooki with a bottle of sake and an Asian rice hat.
 
-The last phase of the boss is a big flying dragon.
+The last phase of the boss is a big flying dragon. Some of the forms of this boss (such as the tanooki) reinforce the humoristic appeal of the game.
 
 The color that predominates in the sanctuary is a dark green, which is the color of the walls and stones. Also, the dragon head and the phases of the morphing ball have all a more vivid, blue-ish green. Also, as an exception, the Red Flying Mine, have a red/orange color that contrasts with the rest of the level. 
 
 ###Atler
 ![](http://i.imgur.com/D56lOSB.png)
 
-Atler's level is a huge building that flies through the skies. The only regular enemies in this level are the Orange Sentinels. While crossing the enormous fortress, the player will pass through six statues that can be destroyed and will all drop two [Power Ups](https://github.com/EdgyPoint/Project-1/wiki/Design#items) or a [Bomb](https://github.com/EdgyPoint/Project-1/wiki/Design#items).
+Atler's level is a huge building that flies through the skies. The only regular enemies in this level are the Golden Sentinels. While crossing the enormous fortress, the player will pass through six statues that can be destroyed and will all drop two [Power Ups](https://github.com/EdgyPoint/Project-1/wiki/Design#items) or a [Bomb](https://github.com/EdgyPoint/Project-1/wiki/Design#items).
 
 Right after the statues, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will appear, all of three riding a big, red robot. First, this robot will use a sniper rifle with a wide cannon to attempt to kill the player. When the rifle is destroyed, the robot will now use a huge machine gun with three cannons per side and a scope. After the big machine gun, the robot will use some kind of square machine gun, which rests on the robot's shoulder. Finally, after the square machine gun is eliminated, the robot will use its final weapon: a machine with four guns and lots of engines, even bigger than the robot's big second weapon. Destroying this last weapon will also destroy the robot, and [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will snap out wielding a white flag in signal of surrender.
 
