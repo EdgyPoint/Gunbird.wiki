@@ -91,7 +91,13 @@ Atler's level is a huge building that flies through the skies. The only regular 
 
 Right after the statues, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will appear, all of three riding a big, red robot. First, this robot will use a sniper rifle with a wide cannon to attempt to kill the player. When the rifle is destroyed, the robot will now use a huge machine gun with three cannons per side and a scope. After the big machine gun, the robot will use some kind of square machine gun, which rests on the robot's shoulder. Finally, after the square machine gun is eliminated, the robot will use its final weapon: a machine with four guns and lots of engines, even bigger than the robot's big second weapon. Destroying this last weapon will also destroy the robot, and [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will snap out wielding a white flag in signal of surrender.
 
-After the red robot, the character will get to the last part of the stone fortress, the Prism. The magic mirror will come out of the player and activate the prism, which will change its color to blue, and then to a bright, low-saturated green, start rotating, and attack the player. Upon destroying the Prism, a big hooded character will appear. The character will take off its hood and reveal himself as Atler, the Mirror Guardian. Then, Atler will tell the player that he will grant his wish, but he wants to check its strength. 
+After the red robot, the character will get to the last part of the stone fortress, the Prism. The magic mirror will come out of the player and activate the prism, which will change its color to blue, and then to a bright, low-saturated green, start rotating, and attack the player. Upon destroying the Prism, a big hooded character will appear. The character will take off its hood and reveal himself as Atler, the Mirror Guardian. Then, Atler will tell the player that he will grant his wish, but he wants to check its strength, and the final battle of the game will start.
+
+![](http://i.imgur.com/rDaf3r9.png)
+
+The final batlle consists on Atler generating different structures with mystic paper, and shooting constantly. Atler creates two big spheres with spikes, a prism, and little birds.
+
+The fortress is a light brown color, which is the predominant one in most part of the level. 
 
 ###Level backgrounds
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
