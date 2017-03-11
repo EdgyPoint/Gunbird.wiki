@@ -154,7 +154,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/JAAjv2m.png)|Trump Airship|19|500|
 |![](http://i.imgur.com/rpJViVR.png)|Turretcopter|1|200|
-|![](http://i.imgur.com/rpJViVR.png)|Rotating Turret|2|500|
+|![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|
 |![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|
 |![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|
