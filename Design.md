@@ -7,7 +7,7 @@
   - 3.1-[Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies)
     - 3.1.1 [Common Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#common-enemies)
     - 3.1.2 [Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
-    - 3.1.3 [Forest level](https://github.com/EdgyPoint/Project-1/wiki/Design#forest-level)
+    - 3.1.3 [Jungle level](https://github.com/EdgyPoint/Project-1/wiki/Design#jungle-level)
     - 3.1.4 [Village level](https://github.com/EdgyPoint/Project-1/wiki/Design#village-level)
     - 3.1.5 [Sea level](https://github.com/EdgyPoint/Project-1/wiki/Design#sea-level)
     - 3.1.6 [Mine level](https://github.com/EdgyPoint/Project-1/wiki/Design#mine-level)
