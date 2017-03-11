@@ -139,7 +139,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|Two different patterns. multi-dimesional attack, and aimed four-shot burst.|
 |![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|Simple aimed shot.|
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
-|![](http://i.imgur.com/Ml2ZT6U.jpg)|Ace's Airship|Unknown|5,400 |Two patterns. Constant triple shot, and fast single shot.|
+|![](http://i.imgur.com/Ml2ZT6U.jpg)|Ace's Airship|92|5,400 |Two patterns. Constant triple shot, and fast single shot.|
 |![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|Simple big shot.|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|5,000|Diverse multi-directional shots.|
