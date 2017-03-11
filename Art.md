@@ -59,11 +59,34 @@ The mine is the most monotonous level. The background is only a plain orange wit
 ![](http://i.imgur.com/0aHwXyh.png)
 
 
+
 ###Sanctuary
 ![](http://i.imgur.com/rNnP9FQ.png)
 
+The sanctuary looks similar to the ruins in color tones, but it looks much more like a proper building, instead of some destroyed ruins. The enemies in this level have, as the boss of the ruins, an ancient, threatening look, as if they were constructed long ago to keep away everyone who wants to access the sanctuary. The first boss in this level is a big skull surrounded by fire that comes out of a stone coffin. Then the player arrives to a wall with what looks like the head of a mayan dragon, which will make a green ball appear when destroyed. The ball may then change form, and it will randomly take a form out of these:
+
+* A big ball with an eye and a mouth.
+* A robot-like creature.
+* A big flying fish.
+* Also a big ball, bust just with an eye and what looks like hair. MIQUEL VASOVSQUI
+
+When the first phase of the boss is killed, it will morph into one of these:
+
+* A big skull with red eyes.
+* A giant, rotating, realistic-looking tanooki with a bottle of sake and an Asian rice head.
+
+The last phase of the boss is a big flying dragon.
+
+The color that predominates in the sanctuary is a dark green, which is the color of the walls and stones. Also, the dragon head and the phases of the morphing ball have all a more vivid, blue-ish green. Also, as an exception, the Red Flying Mine, have a red/orange color that contrasts with the rest of the level. 
+
 ###Atler
 ![](http://i.imgur.com/D56lOSB.png)
+
+Atler's level is a huge building that flies through the skies. The only regular enemies in this level are the Orange Sentinels. While crossing the enormous fortress, the player will pass through six statues that can be destroyed and will all drop two [Power Ups](https://github.com/EdgyPoint/Project-1/wiki/Design#items) or a [Bomb](https://github.com/EdgyPoint/Project-1/wiki/Design#items).
+
+Right after the statues, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will appear, all of three riding a big, red robot. First, this robot will use a sniper rifle with a wide cannon to attempt to kill the player. When the rifle is destroyed, the robot will now use a huge machine gun with three cannons per side and a scope. After the big machine gun, the robot will use some kind of square machine gun, which rests on the robot's shoulder. Finally, after the square machine gun is eliminated, the robot will use its final weapon: a machine with four guns and lots of engines, even bigger than the robot's big second weapon. Destroying this last weapon will also destroy the robot, and [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) will snap out wielding a white flag in signal of surrender.
+
+After the red robot, the character will get to the last part of the stone fortress, the Prism. The magic mirror will come out of the player and activate the prism, which will change its color to blue, and then to a bright, low-saturated green, start rotating, and attack the player. Upon destroying the Prism, a big hooded character will appear. The character will take off its hood and reveal himself as Atler, the Mirror Guardian. Then, Atler will tell the player that he will grant his wish, but he wants to check its strength. 
 
 ###Level backgrounds
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
