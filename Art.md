@@ -6,7 +6,7 @@ The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game)
 Gunbird's [storyline](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure) isn't serious at all, so all visual elements in the game are built around this concept. Enemies' sprites are sci-fi-looking, because the villains of the game, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters), use lots of different machines when attempting to stop the player.
 
 ##Sprites
-
+All sprites in the game are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Sprites).
 
 ##Level art
 
@@ -21,3 +21,4 @@ The ambientation of this level is a jungle which is full of [The Trump](https://
 ###Village
 What looks like a classic European village is the scenario of this level. It's full of houses (with some bellic modifications made by [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)), the floor is made of stone, and it has some brigdes. At the end of the level there is a train station and a railroad, where [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s train will appear. This train has many different phases, first, the player must fight the three ground robots of [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters), then, the next wagon is armed with six turrets and two machine guns. The lead wagon of the train has some guns on its back part, which will keep opening and closing. Last, upon destroying the lead wagon, a big robot will eject from it and keep moving on the railroad. This robot has two guns on its "face", two cannons on each side of its chest, and two big arms with three guns each. The robot is also able to eject its weapon hands forward to shoot.
 
+All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
