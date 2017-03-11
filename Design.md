@@ -161,14 +161,12 @@ List of enemies that appear in more than one level.
 #### Ruins level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|
+|![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|Steady two-sullet shots.|
 |![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|
 |![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown*|5,000|
-|![](http://i.imgur.com/DQWVfz8.png)|Midboss Part: Claude Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown*|5,000|
-|![](http://i.imgur.com/zWxY299.png)|Midboss Part: Ace Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown*|5,000|
-|![](http://i.imgur.com/MOVdvLz.png)|Midboss Part: The Boss Airship's Turrets|40|1,000| |
+|![](http://i.imgur.com/DQWVfz8.png) ![](http://i.imgur.com/zWxY299.png) ![](http://i.imgur.com/MOVdvLz.png)|The Trump Trio turrets|40|1,000|Two different patterns. double penta-directional shot, and double multi-directional shots.|
 |![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|
 |![](http://i.imgur.com/LHuLJXY.png)|Boss: Twin Small Totems|Unknown*|7,000|
