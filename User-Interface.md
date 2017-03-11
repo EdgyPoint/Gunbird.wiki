@@ -3,6 +3,10 @@
 
 The first screen seen when starting Gunbird displays, blinking, the messages "GAME OVER" and "INSERT COIN". Behind these, the company's (Psikyo) logo, the credits of the game, a cutscene featuring the game's characters and the name of the game, and a demo using [Marion](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters) and [Ash](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters) in cooperative mode, is played. This screen is replaced by the Start Menu when a coin is inserted in the machine, returning to the Looping Cutscene if the player does not press start for some seconds, and until "START" button is pressed. During this second display of this screen, a "START" text will be shown instead of "INSERT COIN", and it will also show the current amount of coins in the machine, and will return to the Start Menu if any button is pressed.
 
+The main purpose of this screen is to attract players to play the game. As all cabinets in arcade centers, the machine was always turned on, so that people could just put in the money and start playing up right away, so the looping cutscene was being played in order to draw customers' attention by the looks of the characters, and the visual demo's utility is to 
+show exactly how the game is, for the players to know what is the game about without need to explain it in text.
+
+
 ##Start Menu
 ![](http://i.imgur.com/baglBMf.png)
 
