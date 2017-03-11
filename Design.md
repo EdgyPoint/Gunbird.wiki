@@ -81,7 +81,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/NHRzq58.png) ![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot.|
 |![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you.|
-|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
+|![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|Two diferent patterns. Doble forward shoot and double multi-diectional shoot.|
 |![](http://i.imgur.com/58HE8RN.png)|Ace's Ground Robot|92|6,000|
 |![](http://i.imgur.com/xM4Vo76.png)|Claude's Airship|92|5,000|
 |![](http://i.imgur.com/YpZ02Cr.png)|"The Boss" Ground Robot|92|6,000|
@@ -91,13 +91,13 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Castle level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4,000|
-|![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3,000|
-|![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|
+|![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4,000|Multi-directional attack. Shoots twice.|
+|![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3,000|Structure.|
+|![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|Shoots two bullets at steady pace.|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|
-|![](http://i.imgur.com/r7sFBDE.png)|Vase|12| - | 
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|  |
-|![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|  |
+|![](http://i.imgur.com/r7sFBDE.png)|Vase|12| 0 |Structure. Only gives Coins.|
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
+|![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
 #### Jungle level
 |Image|Name|HitPoints|Score|Description|
