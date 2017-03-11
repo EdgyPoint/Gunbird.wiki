@@ -5,14 +5,15 @@
 2. [Narrative Structure](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure)
 3. [Level Analysis](https://github.com/EdgyPoint/Project-1/wiki/Design#level-analysis)
   - 3.1-[Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies)
-    - 3.1.1 [Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
-    - 3.1.2 [Jungle level](https://github.com/EdgyPoint/Project-1/wiki/Design#jungle-level)
-    - 3.1.3 [Village level](https://github.com/EdgyPoint/Project-1/wiki/Design#village-level)
-    - 3.1.4 [Sea level](https://github.com/EdgyPoint/Project-1/wiki/Design#sea-level)
-    - 3.1.5 [Mine level](https://github.com/EdgyPoint/Project-1/wiki/Design#mine-level)
-    - 3.1.6 [Ruins level](https://github.com/EdgyPoint/Project-1/wiki/Design#ruins-level)
-    - 3.1.7 [Sanctuary level](https://github.com/EdgyPoint/Project-1/wiki/Design#sanctuary-level)
-    - 3.1.8 [Atler's level](https://github.com/EdgyPoint/Project-1/wiki/Design#atlers-level)
+    - 3.1.1 [Common Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design/_edit#common-enemies)
+    - 3.1.2 [Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
+    - 3.1.3 [Jungle level](https://github.com/EdgyPoint/Project-1/wiki/Design#jungle-level)
+    - 3.1.4 [Village level](https://github.com/EdgyPoint/Project-1/wiki/Design#village-level)
+    - 3.1.5 [Sea level](https://github.com/EdgyPoint/Project-1/wiki/Design#sea-level)
+    - 3.1.6 [Mine level](https://github.com/EdgyPoint/Project-1/wiki/Design#mine-level)
+    - 3.1.7 [Ruins level](https://github.com/EdgyPoint/Project-1/wiki/Design#ruins-level)
+    - 3.1.8 [Sanctuary level](https://github.com/EdgyPoint/Project-1/wiki/Design#sanctuary-level)
+    - 3.1.9 [Atler's level](https://github.com/EdgyPoint/Project-1/wiki/Design#atlers-level)
   - 3.2 [Items](https://github.com/EdgyPoint/Project-1/wiki/Design#items)
 4. [Gameplay](https://github.com/EdgyPoint/Project-1/wiki/Design#gameplay)
   - 4.1 [Controls](https://github.com/EdgyPoint/Project-1/wiki/Design#controls)
@@ -72,7 +73,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 ## Level Analysis
 
 ### Enemies
-### Common Enemies
+#### Common Enemies
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
