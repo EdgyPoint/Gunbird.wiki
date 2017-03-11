@@ -162,7 +162,7 @@ List of enemies that appear in more than one level.
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|Steady two-sullet shots.|
-|![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|
+|![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|Structure.|
 |![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown*|5,000|
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown*|5,000|
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown*|5,000|
