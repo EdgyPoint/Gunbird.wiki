@@ -21,12 +21,34 @@ All sprites in the game are stored [here](https://github.com/EdgyPoint/Project-1
 Each level in Gunbird has a different ambientation, as the game takes place in many different scenarios, such as the jungle, the sea, a mine, or some ruins.
 
 ###Castle
+![](http://i.imgur.com/yFpIhjQ.png)
+
 This level takes place on a medieval castle which has been slightly modified by [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters) to have cannons and guns, in order to prevent the protagonist from taking the mirror piece. The boss in this level has two phases. The first one is a weird-looking building that looks like some kind of UFO, and the second phase is a flying robot that looks like a medieval knight, with an armor, a lance and a shield.
 
 ###Jungle
+![](http://i.imgur.com/5EI1DjL.png)
+
 The ambientation of this level is a jungle which is full of [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s war machines. The scenario is very dynamic in this level because, as the player moves forward, chunks of the jungle will move to the sides and open, revealing what's behind them, which usually are enemies. This level's boss is a red, big mobile fortress armored with lots of guns, and on its second phase it will use some helixes to fly up and start moving.
 
 ###Village
+![](http://i.imgur.com/BVqu9cQ.png)
+
 What looks like a classic European village is the scenario of this level. It's full of houses (with some bellic modifications made by [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)), the floor is made of stone, and it has some brigdes. At the end of the level there is a train station and a railroad, where [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)'s train will appear. This train has many different phases, first, the player must fight the three ground robots of [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters), then, the next wagon is armed with six turrets and two machine guns. The lead wagon of the train has some guns on its back part, which will keep opening and closing. Last, upon destroying the lead wagon, a big robot will eject from it and keep moving on the railroad. This robot has two guns on its "face", two cannons on each side of its chest, and two big arms with three guns each. The robot is also able to eject its weapon hands forward to shoot.
+
+###Sea
+![](http://i.imgur.com/8eXB9Zm.png)
+
+###Mine
+![](http://i.imgur.com/Yy91kgs.png)
+
+###Ruins
+![](http://i.imgur.com/0aHwXyh.png)
+
+###Sanctuary
+
+
+###Atler
+
+
 
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
