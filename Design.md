@@ -143,7 +143,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|0|
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|0|
 |![](http://i.imgur.com/EgrLMXc.png)|Boss Part: Pterodactile Wing|160|4,000|
-|![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|  |0|
+|![](http://i.imgur.com/691xdHh.png)|Boss: Pterodactile Robot|373|0|
 
 
 #### Mine Level
