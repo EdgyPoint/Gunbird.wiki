@@ -150,19 +150,31 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 
+#### Ruins level
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 
+#### Sanctuary level
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 
+#### Atler's level
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
 
 ### Items
 |Image|Name|Description|
 |-----|----|-----------|
+|![](http://i.imgur.com/13WYxpk.png)|Power Up|Power Ups will upgrade the character's attack someway. If the player has already the maximum amount of power ups, they will instead award 2,000 score points.|
+|![](http://i.imgur.com/ewPWVdw.png)|Bomb|Bombs can be taken by the player and be used later to fire a powerful attack. If the player has already the maximum amount of bombs, they will instead award 10,000 score points.|
+|![](http://i.imgur.com/IoXZX8h.png) ![](http://i.imgur.com/rqOWttN.png)|Coins|Coins will appear when destroying some parts of the scenario. Taking them awards 200 score points to the player.|
 
 ## Gameplay
 The player plays the game using 3 mechanics: moving, shooting and firing bombs. The character's movement is 8-directional, which means that it's restricted to moving up, down, left, right, and diagonally.
 
 When the player hits the shoot button once, a 4-shot barrage is fired. If the button is repeatedly pressed, shot barrages will connect and the character will shoot constantly. Also, if the shoot button is pressed for some seconds, the character will charge up, and perform a powerful attack upon button release, that deals much more damage than single hits. During the levels, enemies or other destroyable structures (like cottages, castle parts, pillars, statues...) may drop PowerUps. These PowerUps will be taken by the player if he touches them, and will upgrade the character's main shooting (but the charged shot stays the same). At 3 PowerUps taken, the character will get to its maximum shooting power, and if more PowerUps are taken they will give 2,000 score points instead.
 
-Also, if the player hits the bomb button, all projectiles that are currently in screen will be eliminated, and a powerful attack will be unleashed by the character, which will deal massive damage to any enemy it hits. Unlike regular shots, the player can't keep using bombs repeatedly. First, because there is some delay needed between each bomb use, and second because bombs are limited, and the player needs to collect them through the level (just like Power Ups). As Power Ups, when the player has the maximum amount of bombs, six, subsequent bombs will not be taken, and give 10,000 score points to the player.
+Also, if the player hits the bomb button, all enemy-fired projectiles that are currently in screen will be eliminated, and a powerful attack will be unleashed by the character, which will deal massive damage to any enemy it hits. Unlike regular shots, the player can't keep using bombs repeatedly. First, because there is some delay needed between each bomb use, and second because bombs are limited, and the player needs to collect them through the level (just like Power Ups). As Power Ups, when the player has the maximum amount of bombs, six, subsequent bombs will not be taken, and give 10,000 score points to the player.
 
 Each of the five [main characters](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters) of the game has a unique shooting and bombing animations and mechanics.
 
