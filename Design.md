@@ -139,7 +139,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|Two different patterns. multi-dimesional attack, and aimed four-shot burst.|
 |![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|Simple aimed shot.|
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
-|![](http://i.imgur.com/Ml2ZT6U.jpg)|Ace's Airship| | |Two patterns. Constant triple shot, and fast single shot.|
+|![](http://i.imgur.com/Ml2ZT6U.jpg)|Ace's Airship|Unknown|5,400 |Two patterns. Constant triple shot, and fast single shot.|
 |![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|Simple big shot.|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|5,000|Diverse multi-directional shots.|
@@ -167,8 +167,11 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|
 |![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|
 |![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown|Unknown|
+|![](http://i.imgur.com/DQWVfz8.png)|Midboss Part: Claude Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown|Unknown|
+|![](http://i.imgur.com/zWxY299.png)|Midboss Part: Ace Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown|Unknown|
+|![](http://i.imgur.com/MOVdvLz.png)|Midboss Part: The Boss Airship's Turrets|40|1,000| |
 |![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1| | |
 |![](http://i.imgur.com/LHuLJXY.png)|Boss: Flying Totems| | |
