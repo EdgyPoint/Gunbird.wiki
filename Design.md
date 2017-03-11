@@ -175,7 +175,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket| | |
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|Unknown*|10,000|
 |![](http://i.imgur.com/LHuLJXY.png)|Boss: Flying Totems|Unknown*|7,000|
-|![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*| | 
+|![](http://i.imgur.com/JXb4rDZ.png)|Boss: Golden Flying Totem|Unknown*|10,000| 
 
 
 #### Sanctuary level
