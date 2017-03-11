@@ -68,12 +68,12 @@ The sanctuary looks similar to the ruins in color tones, but it looks much more 
 * A big ball with an eye and a mouth.
 * A robot-like creature.
 * A big flying fish.
-* Also a big ball, bust just with an eye and what looks like hair. MIQUEL VASOVSQUI
+* Also a big ball, called Miquel Vasovsqui, bust just with an eye and what looks like hair. 
 
 When the first phase of the boss is killed, it will morph into one of these:
 
 * A big skull with red eyes.
-* A giant, rotating, realistic-looking tanooki with a bottle of sake and an Asian rice head.
+* A giant, rotating, realistic-looking tanooki with a bottle of sake and an Asian rice hat.
 
 The last phase of the boss is a big flying dragon.
 
