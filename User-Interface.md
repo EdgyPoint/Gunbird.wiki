@@ -32,7 +32,7 @@ The game HUD displays the data of Player 1 in the left of the screen and the one
 ##Game Over Screen
 ![](http://i.imgur.com/7awBQLY.png)
 
-When the player hasn't got any extra lives left, it will be a Game Over and this screen will show up. It will endarken the scenario and characters and show a "GAME OVER" message, and below it "CONTINUE?" and a counter. Also on the bottom of the screen the current credit will be shown. If the timer expires and the player hasn't hit START, the game will return to the [Looping Cutscene](https://github.com/EdgyPoint/Project-1/wiki/User-Interface/_edit#looping-cutscene).
+When the player hasn't got any extra lives left, it will be a Game Over and this screen will show up. It will endarken the scenario and characters and show a "GAME OVER" message, and below it "CONTINUE?" and a counter. Also on the bottom of the screen the current credit will be shown. If the timer expires and the player hasn't hit START, the game will return to the looping cutscene.
 
 ##Sprites
 All sprites of the game's UI are stored 
