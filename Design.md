@@ -98,7 +98,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/bSannSW.png)|Castle Turret|20|1,000|Shoots two bullets at steady pace.|
 |![](http://i.imgur.com/cIJLbfd.png)|Castle Structure 2|25|3,000|Structure.|
 |![](http://i.imgur.com/r7sFBDE.png)|Vase|12| 0 |Structure. Only gives Coins.|
-|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
+|![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396|0| Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347|25,000 |Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
 #### Jungle level
@@ -135,7 +135,7 @@ List of enemies that appear in more than one level.
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|
-|![](http://i.imgur.com/oIRlKHS.png)|Turret Tower|48|2,000|Multi-directional burst of bullets.|
+|![](http://i.imgur.com/oIRlKHS.png)|Turret Tower|48|2,000|Same attack pattern as current Turrets (see in Common Enemies).|
 |![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|Two different patterns. multi-dimesional attack, and aimed four-shot burst.|
 |![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|Simple aimed shot.|
 |![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
