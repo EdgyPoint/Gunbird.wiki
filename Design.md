@@ -169,10 +169,23 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Ruins level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
+|![](http://i.imgur.com/nv0XBiF.png)|Turretcopter|1|200|
+|![](http://i.imgur.com/JAAjv2m.png)|Trump Airship|19|500|
+|![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|
+|![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|
+|![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|
+|![](http://i.imgur.com/YcVKDsG.png)|Claude's Ground Robot|86|6,000|
+|![](http://i.imgur.com/lzQMABi.png)|Heavy Armored Robot|87|4,000|
+|![](http://i.imgur.com/LKTZWL1.png)|Red Bomb|1|200|
+|![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown|Unknown|
+|![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown|Unknown|
+|![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown|Unknown|
+|![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket|-|-|
 
 #### Sanctuary level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
+
 
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
