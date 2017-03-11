@@ -78,7 +78,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
 |![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|Shoots 4 bullets evey time. Two aim at your left and two at your right.|
-|![](http://i.imgur.com/NHRzq58.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
+|![](http://i.imgur.com/NHRzq58.png) ![](http://i.imgur.com/Hx3B4T7.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|Moves in fixed paths. Doesn't shoot.|
 |![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|Shoots directly towards you.|
 |![](http://i.imgur.com/CfMgBwI.png)|Claude's Ground Robot|89|6,000|
