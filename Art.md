@@ -5,6 +5,11 @@ The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game)
 
 Gunbird's [storyline](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure) isn't serious at all, so all visual elements in the game are built around this concept. Enemies' sprites are sci-fi-looking, because the villains of the game, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters), use lots of different machines when attempting to stop the player.
 
+##Sprites
+
+
+##Level art
+
 Each level in Gunbird has a different ambientation, as the game takes place in many different scenarios, such as the jungle, the sea, a mine, or some ruins.
 
 ###Castle
