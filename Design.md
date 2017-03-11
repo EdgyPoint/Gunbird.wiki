@@ -2,9 +2,7 @@
 1. [Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#characters)
   - 1.1[Playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#playable-characters)
   - 1.2[Non-playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)
-
 2-[Narrative Structure](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure)
-
 3-[Level Analysis](https://github.com/EdgyPoint/Project-1/wiki/Design#level-analysis)
   - 3.1-[Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies)
     -3.1.1-[Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
