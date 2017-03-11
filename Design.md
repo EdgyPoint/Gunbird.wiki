@@ -148,14 +148,14 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Mine Level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|
-|![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|
-|![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|
-|![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|
-|![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|
-|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000
-|![](http://i.imgur.com/VRH7EQ2.png)|Boss: Flying Core|469|15,000|
-|![](http://i.imgur.com/EH5wtKy.png)|Boss Part: Flying Bomb|4|500|
+|![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|Constanly shoots two bullets at you.|
+|![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|Structure. Contains Coins.|
+|![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|Two different patterns. Double shoot forward and multi-directional shoot.|
+|![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|Steady one-bullet shoots.|
+|![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|Two patterns. Same attack pattern as Robot Machineguns, and seldom two-bullet shoots.|
+|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000|Faster then the other part's individual bullet shoots.|
+|![](http://i.imgur.com/VRH7EQ2.png)|Boss: Flying Core|469|15,000|Two different patterns. Multi-directional attack, and two forward bullets. Also creates Boss Part: Flying Bomb.|
+|![](http://i.imgur.com/EH5wtKy.png)|Boss Part: Flying Bomb|4|500|Fast and constant linear bullets towards you.|
 
 
 #### Ruins level
