@@ -73,13 +73,19 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 
 
 ### Enemies
+### Common Enemies
+|Image|Name|HitPoints|Score|Description|
+|-----|----|---------|-----|-----------|
+
+
+
 #### Castle level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second|
+|![](http://i.imgur.com/axr9UoG.png)|Trump Airship|19|500|Shoots four bullets at fixed points. Only moves forward at steady pace, and stops twice for a second.|
 |![](http://i.imgur.com/IaBsMvC.png)|Castle Mortar|20|4,000|
-|![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|
-|![](http://i.imgur.com/NHRzq58.png)|Rotating Turret|2|500|
+|![](http://i.imgur.com/59SbqM1.png)|Heavy Armored Robot|87|4,000|Shoots 4 bullets evey time. Two aim at your left and two at your right.|
+|![](http://i.imgur.com/NHRzq58.png)|Rotating Turret|2|500|Always aims at you. Shoots at your position one single bullet.|
 |![](http://i.imgur.com/MPw1np2.png)|Castle Structure 1|10|3,000|
 |![](http://i.imgur.com/RpvX4nJ.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/mEP34le.png)|Turretcopter|1|200|
@@ -112,10 +118,10 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 #### Village Level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/jUqNxhF.png)|Trump Airship|19|500|
+|![](http://i.imgur.com/jUqNxhF.png)|Trump Airship|19|500|Description in:  
 |![](http://i.imgur.com/eJavybZ.png)|Rotating Turret|2|500|
 |![](http://i.imgur.com/vOkgYTU.png)|Heavy Armored Robot|87|4,000|
-|![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|
+|![](http://i.imgur.com/4xors9P.png)|Window Cannon|5|200|Doesn't aim at you. Shoots bullets in both diagonals at steady pace.|
 |![](http://i.imgur.com/eGca9C1.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/EwSlCzH.png)|Chimney Cannon|10|200|
 |![](http://i.imgur.com/ckJnhtJ.png)|Rooftop Cannon|10|200|
