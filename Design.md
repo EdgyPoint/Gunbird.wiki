@@ -158,11 +158,11 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/zfuepKM.png)|Rail Tank|50|5,000|
 |![](http://i.imgur.com/XkY7lZU.png)|Oil Tank|19|1,000|
 |![](http://i.imgur.com/ZOR4Xgc.png)|Heavy Armored Airship|90|5,000|
-|![]http://i.imgur.com/Tc0ve8c.png)|Flying Gunner Robot|4|400|
+|![](http://i.imgur.com/Tc0ve8c.png)|Flying Gunner Robot|4|400|
 |![](http://i.imgur.com/LKTZWL1.png)|Red Bomb|1|200|
 |![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|
 |![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|
-|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|
+|![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000
 
 
 #### Ruins level
