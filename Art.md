@@ -1,15 +1,15 @@
 ### Index
 1. [Mood Analysis](https://github.com/EdgyPoint/Project-1/wiki/Art#mood-analysis)
-2. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#sprites)
-3. [Level Art](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#level-art)
-  - 3.1 [Castle](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#castle)
-  - 3.2 [Jungle](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#jungle)
-  - 3.3 [Village](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#village)
-  - 3.4 [Sea](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#sea)
-  - 3.5 [Mine](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#mine)
-  - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#ruins)
-  - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#sanctuary)
-  - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/_edit#atler)
+2. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/Art/#sprites)
+3. [Level Art](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-art)
+  - 3.1 [Castle](https://github.com/EdgyPoint/Project-1/wiki/Art/#castle)
+  - 3.2 [Jungle](https://github.com/EdgyPoint/Project-1/wiki/Art/#jungle)
+  - 3.3 [Village](https://github.com/EdgyPoint/Project-1/wiki/Art/#village)
+  - 3.4 [Sea](https://github.com/EdgyPoint/Project-1/wiki/Art/#sea)
+  - 3.5 [Mine](https://github.com/EdgyPoint/Project-1/wiki/Art/#mine)
+  - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/#ruins)
+  - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/#sanctuary)
+  - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/#atler)
 
 ##Mood Analysis
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
