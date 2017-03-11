@@ -99,20 +99,20 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/2lzlTHP.png)|Boss: Robot Knight (Phase 1)|396| | Three different patterns. Steady multi-bullet shoots aimed at you, full round multi-bullet shoots, steady tri-directional shoots.|
 |![](http://i.imgur.com/wS61qKL.png)|Boss: Robot Knight (Phase 2)|347| |Tri-directional lance attack, multi-directional shield attack, and multi-directional helmet attack.|
 
-#### Jungle level
+#### Forest level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|
-|![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|
-|![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400
-|![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|
-|![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|
-|![](http://i.imgur.com/a6keEm6.png)|Boss Part: Fortress "Feet"|70|2,000|
-|![](http://i.imgur.com/LlcyFra.png)|Boss Part: Fortress Side Guns|25|1,000|
-|![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|
-|![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|
-|![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|
-|![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|
+|![](http://i.imgur.com/fzXZLAC.png)|Beecopter|1|200|Diagonal movements, one-bullet shoots.|
+|![](http://i.imgur.com/YxMXxIB.png)|Jungle Cottage|10|200|Structure that covers things.|
+|![](http://i.imgur.com/vAbVF0O.png)|Red Machine Gun|15|400|Multiple double shoots.|
+|![](http://i.imgur.com/V9cv1Fb.png)|Mounted MiniTurret|5|200|Simple shoots.|
+|![](http://i.imgur.com/jAFqrCM.png)|Flying Cannon Robot|6|500|Shoots one bullet forward, backward and sideways.|
+|![](http://i.imgur.com/a6keEm6.png)|Boss Part: Fortress "Feet"|70|2,000|Shoots two bullets twice and one bullet twice.|
+|![](http://i.imgur.com/LlcyFra.png)|Boss Part: Fortress Side Guns|25|1,000|Multiple double shoots.|
+|![](http://i.imgur.com/vqReHov.png)|Boss: Flying Fortress (Phase 1)|90|0|Multiple tri-directional attack.|
+|![](http://i.imgur.com/skTOcZX.png)|Boss Part: Fortress Turrets|80|1,000|Multi-directional shoots.|
+|![](http://i.imgur.com/T1qKWKr.png)|Boss Part: Fortress Auxiliary Engine|24|2,000|Doesn't shoot.|
+|![](http://i.imgur.com/GogeCQY.png)|Boss: Flying Fortress (Phase 2)|245|15,000|Two different patterns. Fast single bullet shoot, and five Penta-directonal shoots.|
 
 
 #### Village Level
