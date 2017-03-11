@@ -163,7 +163,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |![](http://i.imgur.com/1ktUrFB.png)|Boss Part: Robot Machineguns|40|2,000|
 |![](http://i.imgur.com/TcZcOyn.png)|Boss Part: Robot Shoulders|118|3,000|
 |![](http://i.imgur.com/oXqCxcs.png)|Boss: Rail Armored Robot|298|8,000
-
+|![](http://i.imgur.com/VRH7EQ2.png)|Boss: Flying Core|
 
 #### Ruins level
 |Image|Name|HitPoints|Score|Description|
