@@ -1,8 +1,8 @@
 ### Index
-* 1-[Music](https://github.com/EdgyPoint/Project-1/wiki/Audio#music)
-* 2-[Sound Effects](https://github.com/EdgyPoint/Project-1/wiki/Audio#sound-effects)
-* 2.1-[Voices](https://github.com/EdgyPoint/Project-1/wiki/Audio#voices)
-* 3-[Download Links](https://github.com/EdgyPoint/Project-1/wiki/Audio#download-links)
+1. [Music](https://github.com/EdgyPoint/Project-1/wiki/Audio#music)
+2. [Sound Effects](https://github.com/EdgyPoint/Project-1/wiki/Audio#sound-effects)
+  - 2.1 [Voices](https://github.com/EdgyPoint/Project-1/wiki/Audio#voices)
+3. [Download Links](https://github.com/EdgyPoint/Project-1/wiki/Audio#download-links)
 
 ## Music
 The Original Soundtrack of Gunbird consists of the following songs:
