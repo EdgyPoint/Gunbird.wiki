@@ -67,7 +67,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 |Ash-Yuan Nang|They both think about a wish. Atler asks someone for a wish but they want "to think for a while". Atler interprets it as their wish
 |Ash-Tetsu|Tetsu wants a handsome boyfriend, while Ash wants a space rocket. Atler makes a handsome rocket space boy
 |Ash-Valnus|They become great adventurers in the universe
-|Tetsu-Yuan Nang|THey become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
+|Tetsu-Yuan Nang|They become inmortals and, at some point (when the earth has already been destroyed) they get bored of it
 |Tetsu-Valnus|Tetsu wishes to transform Valnus into a human (expecting him to be handsome)
 |Valnus-Yuan Nang|Yuan wishes to be the strongest person in the world and, after that, hits Valnus|
 
