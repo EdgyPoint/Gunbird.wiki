@@ -44,7 +44,7 @@ _Space Invaders (left) and Spacewar! (right)_
 
 _Gunbird_ resembles other games of the genre. As in _Aero Fighters_, the first levels are randomly chosen (both games' development team is almost the same). Also, lots of assets, such as the sprites for bullets and powerups, in _Gunbird_ are directly taken from _Psikyo_'s first game, _Samurai Aces_. These assets would be re-used again in posterior _Psikyo_ games, like in _Strikers 1945_ and its sequel. Besides that, _Gunbird_ plays like many other _Shoot 'em up_, as it's a game that doesn't innovate at all in terms of gameplay.
 
-![](http://i0.wp.com/files.polldaddy.com/cf652dd318f5307f3456aec264a83353-53f898be73f6f.jpg)
+![](http://museodelvideojuego.com/wp-content/uploads/2008/11/aero-fighters-002.png)
 ![](http://www.freeroms.com/roms_screenshot2/mame_samurai_aces_(world)_2.gif)
 
 _Aero Fighters (left) and Samurai Aces (right)_
