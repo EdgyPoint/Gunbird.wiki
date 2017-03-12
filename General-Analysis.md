@@ -44,4 +44,9 @@ _Space Invaders (left) and Spacewar! (right)_
 
 _Gunbird_ resembles other games of the genre. As in _Aero Fighters_, the first levels are randomly chosen (both games' development team is almost the same). Also, lots of assets, such as the sprites for bullets and powerups, in _Gunbird_ are directly taken from _Psikyo_'s first game, _Samurai Aces_. These assets would be re-used again in posterior _Psikyo_ games, like in _Strikers 1945_ and its sequel. Besides that, _Gunbird_ plays like many other _Shoot 'em up_, as it's a game that doesn't innovate at all in terms of gameplay.
 
+![](https://gamefaqs.akamaized.net/screens/4/6/b/gfs_29340_2_9.jpg)
+![](http://www.freeroms.com/roms_screenshot2/mame_samurai_aces_(world)_2.gif)
+
+_Aero Fighters (left) and Samurai Aces (right)_
+
 The game received positive reviews from the game media when it was ported to the _Sega Saturn_, as it became more known. It was rated at 82% and 80% in the French magazines _Consoles +_ and _Mega Force_. Also, in the Japanese official _Sega Saturn_ Magazine, it was rated at 6, 8 and 9 out of 10. When the game was re-released for the _PlayStation 2_ in the _Gunbird Special Edition_, it also got positive reviews. _Retro Gamer_ gave the game 7/10 stars, and the online site _NowGamer_ gave the game a score of 7.7/10. Nevertheless, the site _Jeuxvideo.com_ was more critical with the game, and only scored it a 9/20.
