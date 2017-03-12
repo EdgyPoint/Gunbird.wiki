@@ -23,6 +23,8 @@ The game features a cast of five characters in scrolling levels with a variety o
 
 ## Development Team
 
+This wiki was entirely created by Edgypoint:
+
 ![](http://i.imgur.com/birh60Z.png)
 
 *Team Logo.*
