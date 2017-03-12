@@ -208,8 +208,8 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/vTxQDSF.png)|Midboss Part: The Trump Final Robot Phase 5 Mini Helicopters|5|500|Steady forward bursts.|
 |![](http://i.imgur.com/qitmV5d.png)|Midboss Part: The Trump Final Robot Phase 5 Arm| | |Steady forward bursts.|
 |![](http://i.imgur.com/1C3rvjn.png)|Midboss Part: The Trump Final Robot Phase 5 Gun| | |Steady tri-directional shots.|
-|![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal| | | |
-|![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian| | | |
+|![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal| | | Two attack patterns. Constant all-rounded shots, and triple penta-diectional shots.|
+|![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian| | |Several attack patterns. 4 Multi-directional shots, 6 multi-directional shots, double multi-directional shots. Also summons a giant pilar that shots a tri-directional shot, two giant spiky balls that move through the screen and 5 small fairies that shot a two-bullet shot.|
 
 
 ### Items
