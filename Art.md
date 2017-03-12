@@ -13,11 +13,21 @@
   - 3.9 [Level backgrounds](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-backgrounds)
 
 ##Mood Analysis
+
+![](http://i.imgur.com/UfL8Ov7.png) ![](http://i.imgur.com/rMimZP1.jpg) ![](http://i.imgur.com/FQKJGeZ.jpg)
+
+*Some of the game's artwork featuring Marion (top-left), Yuan-Nang (top-right) and Valnus (bottom).
+
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
 
 ![](http://i.imgur.com/rlqFG8X.png)
 
 Gunbird's [storyline](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure) isn't serious at all, so all visual elements in the game are built around this concept. Enemies' sprites are sci-fi-looking, because the villains of the game, [The Trump](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters), use lots of different machines when attempting to stop the player.
+
+![](http://i.imgur.com/uoETqEc.jpg)
+
+*Gunbird's cover for the Sega Saturn version of the game.*
+
 
 ##Sprites
 All sprites in the game are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Sprites).
