@@ -4,7 +4,7 @@
   - 1.2 [Non-playable Characters](https://github.com/EdgyPoint/Project-1/wiki/Design#non-playable-characters)
 2. [Narrative Structure](https://github.com/EdgyPoint/Project-1/wiki/Design#narrative-structure)
 3. [Level Analysis](https://github.com/EdgyPoint/Project-1/wiki/Design#level-analysis)
-  - 3.1-[Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies)
+  - 3.1-[Enemies and Structures](https://github.com/EdgyPoint/Project-1/wiki/Design#enemies_and_structures)
     - 3.1.1 [Common Enemies](https://github.com/EdgyPoint/Project-1/wiki/Design#common-enemies)
     - 3.1.2 [Castle level](https://github.com/EdgyPoint/Project-1/wiki/Design#castle-level)
     - 3.1.3 [Jungle level](https://github.com/EdgyPoint/Project-1/wiki/Design#jungle-level)
@@ -72,7 +72,7 @@ In the 2-players version, all the endings are changed, as only the wish of one o
 
 ## Level Analysis
 
-### Enemies
+### Enemies and Structures
 #### Common Enemies
 List of enemies that appear in more than one level.
 
