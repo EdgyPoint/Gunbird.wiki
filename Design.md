@@ -197,7 +197,7 @@ List of enemies that appear in more than one level.
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500| |Steady triple attack.|
+|![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500|Steady triple attack.|
 |![](http://i.imgur.com/erKp3xV.png)|Sarcophagus|78|2,000|Structure.|
 |![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000|Constant tri-directional shots to all directions.|
 |![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |A five-burst shot of one two, three, two then one bullets.|
