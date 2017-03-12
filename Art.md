@@ -116,4 +116,4 @@ The sky behind the building is a dark red with blue parts. The fortress is a lig
 All backgrounds of the levels are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Level%20Backgrounds).
 
 ###Palettes
-The palettes of all the levels in the game are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Palettess).
+The palettes of all the levels in the game are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Palettes).
