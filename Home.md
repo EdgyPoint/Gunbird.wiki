@@ -22,6 +22,9 @@ The game features a cast of five characters in scrolling levels with a variety o
 * [[Art|Art]]
 
 ## Development Team
+
+Edgypoint:
+![](http://i.imgur.com/EKXdXoV.png)
  
 Management:
 * Cristian Palos Lasala  
