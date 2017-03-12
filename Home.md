@@ -46,4 +46,4 @@ Quality Assurance:
 * Lorién Portella López
 * Github: [[Witiza|https://github.com/Witiza]]
 
-![](http://imgur.com/GufOnR3)
+![](http://imgur.com/GufOnR3.png)
