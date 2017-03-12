@@ -197,16 +197,16 @@ List of enemies that appear in more than one level.
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500| |
+|![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500| |Steady triple attack.|
 |![](http://i.imgur.com/erKp3xV.png)|Sarcophagus|78|2,000|Structure.|
-|![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000| |
-|![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |
-|![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3| | |
-|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Phase 3 Machine Gun| | |
-|![](http://i.imgur.com/VCFv66W.png)|Midboss: The Trump Final Robot Phase 4| | |
-|![](http://i.imgur.com/fR7Jvjl.png)|Midboss: The Trump Final Robot Phase 5| | |
-|![](http://i.imgur.com/vTxQDSF.png)|Midboss Part: The Trump Final Robot Phase 5 Mini Helicopters|5|500| |
-|![](http://i.imgur.com/qitmV5d.png)|Midboss Part: The Trump Final Robot Phase 5 Arm| | | |
+|![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000|Constant tri-directional shots to all directions.|
+|![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |A five-burst shot of one two, three, two then one bullets.|
+|![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3| | |Constant two-bullet bursts.|
+|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Phase 3 Machine Gun| | |Constant three-bullet bursts.|
+|![](http://i.imgur.com/VCFv66W.png)|Midboss: The Trump Final Robot Phase 4| | |Constant multi-directional shot.|
+|![](http://i.imgur.com/fR7Jvjl.png)|Midboss: The Trump Final Robot Phase 5| | |Steady multi-directional shot.|
+|![](http://i.imgur.com/vTxQDSF.png)|Midboss Part: The Trump Final Robot Phase 5 Mini Helicopters|5|500| |Steady forward bursts.|
+|![](http://i.imgur.com/qitmV5d.png)|Midboss Part: The Trump Final Robot Phase 5 Arm| | | |Steady forward bursts.|
 |![](http://i.imgur.com/1C3rvjn.png)|Midboss Part: The Trump Final Robot Phase 5 Gun| | | |
 |![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal| | | |
 |![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian| | | |
