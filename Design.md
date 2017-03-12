@@ -19,9 +19,9 @@
   - 4.1 [Controls](https://github.com/EdgyPoint/Project-1/wiki/Design#controls)
   - 4.2 [Difficulty](https://github.com/EdgyPoint/Project-1/wiki/Design#difficulty)
 
-In [Gunbird](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#history-of-the-game) we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot.
-
 ##Characters
+
+In [Gunbird](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#history-of-the-game) we find 9 main characters, 5 of them playable and the other 4 as bosses during the plot.
 #### Playable Characters
 |Character|Name|Description|
 |---------|----|-----------|
