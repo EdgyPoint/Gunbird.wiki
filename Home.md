@@ -25,7 +25,7 @@ The game features a cast of five characters in scrolling levels with a variety o
 
 ![](http://i.imgur.com/birh60Z.png)
 
-*Edgypoint Logo.*
+*Team Logo.*
 
 
 Management:
