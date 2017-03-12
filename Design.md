@@ -186,13 +186,13 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/6MKlBDS.png)|Midboss 2 Part: Flying Blue Orbs|2|300|Single aimed shot. All shoot at the same time.|
 |![](http://i.imgur.com/5o81x6w.png)|Ground Shooting Thing|12|800|Single bullet shot.|
 |![](http://i.imgur.com/NOoF13L.png)|Mayan Dragon Head|Unknown*|5,200|Steady tri and quadra-directional shots.|
-|![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900| |
-|![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown* | |
-|![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Hairy sphere|Unknown*|10,000|
-|![](http://i.imgur.com/G0IdhgF.png)|Boss Phase 1: Sphere boss form|Unknown*| | | 
-|![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000| |
-|![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000| |
-|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*|10,000| |
+|![](http://i.imgur.com/fxWCjO7.png)|Boss Phase 1: Fish form|Unknown*|7,900|Three tri and bi-directional shots. Also summons spheres that shot in cross.|
+|![](http://i.imgur.com/phZ93qw.png)|Boss Phase 1: Robot form|Unknown*| |Two different patterns. Three multi-directional shots, and multiple three-bullet bursts. Also summons two minions that shot double shots in all directions.|
+|![](http://i.imgur.com/vjQKG2C.png)|Boss Phase 1: Hairy sphere|Unknown*|10,000|Two different patterns. A tri and a bi-directional shots, or three shots, a tri a quadra and another three-directional shot.|
+|![](http://i.imgur.com/G0IdhgF.png)|Boss Phase 1: Sphere boss form|Unknown*| |Two different patterns. multiple tri-directional shots, and two multi-directional shots. Also summons spheres that shots at you, three at a time.| 
+|![](http://i.imgur.com/pHkVzcQ.png)|Boss Phase 2: Giant Skull form|Unknown*|6,000|Two different patterns. multiple forward shots, twice at a time, and four multi-directional shots. Also summons small skull that can shot steady tri-directional shots.|
+|![](http://i.imgur.com/WaOe9xY.png)|Boss Phase 2: Tanookie form|Unknown*|12,000|Shots two multi-directional shots. Also summons five spheres that he shots steadily at you, one at a time.|
+|![](http://i.imgur.com/4vM34d7.png)|Boss Final Phase: Dragon form|Unknown*|10,000|Steadily shot two quadra-directional shots and two tri-directional shots.|
 
 #### Atler's level
 |Image|Name|HitPoints|Score|Description|
@@ -202,8 +202,12 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000| |
 |![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |
 |![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3| | |
-|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Machine Gun| | |
-|!
+|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Phase 3 Machine Gun| | |
+|![](http://i.imgur.com/VCFv66W.png)|Midboss: The Trump Final Robot Phase 4| | |
+|![](http://i.imgur.com/fR7Jvjl.png)|Midboss: The Trump Final Robot Phase 5| | |
+|![](http://i.imgur.com/8NlGNng.png)|Midboss Part: The Trump Final Robot Phase 5 Arm| | | |
+|![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal| | | |
+|![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian| | | |
 
 
 ### Items
