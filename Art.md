@@ -16,7 +16,7 @@
 
 ![](http://i.imgur.com/UfL8Ov7.png) ![](http://i.imgur.com/rMimZP1.jpg) ![](http://i.imgur.com/FQKJGeZ.jpg)
 
-*Some of the game's artwork featuring Marion (top), Yuan-Nang (bottom-left) and Valnus (bottom-right).
+*Some of the game's artwork featuring Marion (top), Yuan-Nang (bottom-left) and Valnus (bottom-right).*
 
 The art in [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) has a high humoristic look, which is a recurrent style in Psikyo's games. As the game's characters have a Japanese manga-drawing style appearance, different kinds of resources used in these are used in the game too, for the character's expressions.
 
