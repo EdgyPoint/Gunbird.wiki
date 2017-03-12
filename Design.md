@@ -246,3 +246,9 @@ The [Gunbird](https://github.com/EdgyPoint/Project-1/wiki#about-the-game) arcade
 In the Sega Saturn version, the player moves the character with the controller's D-Pad, fires with "A" and uses the bomb with "B". The "START" button is the own START button of the controller. In the PlayStation and PlayStation 2 versions, the player moves the character either with the D-Pad or with the left stick of the Dualshock controller, fires with "X", uses the bomb with "◻". As in the Saturn, start buttons are the same.
 
 ### Difficulty
+
+The difficulty of the games at the arcades is set to be nearly impossible to complete without using more money.
+Within that category gunbird difficulty is in the pper part of the spectrum. The game is meant to be hard even for two players playing simulaneously so its made to be larger than others similar to it.  
+All the bullets in the game kill you with one hit, enemies can drop bombs when they are killed so you can use more than two per game, and once you beat the full game, before reaching the end you must replay t again with harder attack patterns and more enemies.  
+
+The four first levels have an increasing difficulty, meaning if you play Sea level the first one it will be easier than playing it the fourth one.
