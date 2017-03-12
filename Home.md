@@ -23,9 +23,11 @@ The game features a cast of five characters in scrolling levels with a variety o
 
 ## Development Team
 
-Edgypoint:
-![](http://i.imgur.com/EKXdXoV.png)
- 
+![](http://i.imgur.com/birh60Z.png)
+
+*Edgypoint Logo.*
+
+
 Management:
 * Cristian Palos Lasala  
 * Github: [[Kistofe|https://github.com/kistofe]]
