@@ -211,6 +211,7 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal|356|10,000| Two attack patterns. Constant all-rounded shots, and triple penta-diectional shots.|
 |![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian|1,200|32,000|Several attack patterns. 4 Multi-directional shots, 6 multi-directional shots, double multi-directional shots. Also summons a giant pilar that shots a tri-directional shot, two giant spiky balls that move through the screen and 5 small fairies that shot a two-bullet shot.|
 
+*In some cases the bosses go out of the screen so fast that it is not possible to calculate their HitPoints in an accurate way. 
 
 ### Items
 |Image|Name|Description|
