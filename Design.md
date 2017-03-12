@@ -132,13 +132,13 @@ List of enemies that appear in more than one level.
 #### Sea level
 |Image|Name|HitPoints|Score|Description|
 |-----|----|---------|-----|-----------|
-|![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|
+|![](http://i.imgur.com/IWsyLvl.png)|Aquatic Rotating Turret|2|500|Same as Rotating Turret but moves across the sea.|
 |![](http://i.imgur.com/oIRlKHS.png)|Turret Tower|48|2,000|Same attack pattern as current Turrets (see in Common Enemies).|
 |![](http://i.imgur.com/A5IF1QA.png)|Trump Boat|60|1,000|Two different patterns. multi-dimesional attack, and aimed four-shot burst.|
 |![](http://i.imgur.com/D80Fv6x.png)|Dock Turret|15|400|Simple aimed shot.|
-|![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|
+|![](http://i.imgur.com/gBWZko5.png)|Dock Building|55|800|Structure.|
 |![](http://i.imgur.com/Ml2ZT6U.jpg)|Ace's Airship|92|5,400 |Two patterns. Constant triple shot, and fast single shot.|
-|![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|
+|![](http://i.imgur.com/ELCC9hL.png)|Ship Turret|30|800|Same as Train Turret and Castle Turret.|
 |![](http://i.imgur.com/A3xJLxG.png)  ![](http://i.imgur.com/sMCTgNB.png)|Ship Cannon|28|2,000|Simple big shot.|
 |![](http://i.imgur.com/XvPrhFq.png)|Ship Shooting Pole|165|5,000|Diverse multi-directional shots.|
 |![](http://i.imgur.com/Q4Gcp5l.png)|Ship Main Turret|275|10,000|fixed steady multidirectional shots.|
@@ -163,9 +163,9 @@ List of enemies that appear in more than one level.
 |-----|----|---------|-----|-----------|
 |![](http://i.imgur.com/tIqa8nK.png)|Pilar Machinegun|10|1,000|Steady two-sullet shots.|
 |![](http://i.imgur.com/HfrTC9W.png)|Temple Pilar|18|800|Structure.|
-|![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown*|5,000|
-|![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown*|5,000|
-|![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown*|5,000|
+|![](http://i.imgur.com/ngnR21K.png)|Midboss: Claude's Airship|Unknown*|5,000|Doesn't shoot by itself, uses its turrets.|
+|![](http://i.imgur.com/ADzlnuH.png)|Midboss: Ace's Airship|Unknown*|5,000|Doesn't shoot by itself, uses its turrets.|
+|![](http://i.imgur.com/cuavWeT.png)|Midboss: The Boss' Airship|Unknown*|5,000|Doesn't shoot by itself, uses its turrets.|
 |![](http://i.imgur.com/DQWVfz8.png) ![](http://i.imgur.com/zWxY299.png) ![](http://i.imgur.com/MOVdvLz.png)|The Trump Trio turrets|40|1,000|Two different patterns. double penta-directional shot, and double multi-directional shots.|
 |![](http://i.imgur.com/j2BPwuA.png)|Midboss Part: The Boss' Red Rocket|Unknown*|Unknown*|Steady multi-directional shots.|
 |![](http://i.imgur.com/bx3lVdl.png)|Boss: Flying Totem 1|294|10,000|Two attack patterns. constant single-bullet shots, and double multi-directional shots.|
