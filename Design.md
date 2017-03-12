@@ -200,14 +200,14 @@ List of enemies that appear in more than one level.
 |![](http://i.imgur.com/itgF6hV.png)|Golden Centinel|4|500|Steady triple attack.|
 |![](http://i.imgur.com/erKp3xV.png)|Sarcophagus|78|2,000|Structure.|
 |![](http://i.imgur.com/u8tP9Pa.png)|Midboss: The Trump Final Robot Phase 1|60|5,000|Constant tri-directional shots to all directions.|
-|![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2| | |A five-burst shot of one two, three, two then one bullets.|
-|![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3| | |Constant two-bullet bursts.|
-|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Phase 3 Machine Gun| | |Constant three-bullet bursts.|
-|![](http://i.imgur.com/VCFv66W.png)|Midboss: The Trump Final Robot Phase 4| | |Constant multi-directional shot.|
-|![](http://i.imgur.com/fR7Jvjl.png)|Midboss: The Trump Final Robot Phase 5| | |Steady multi-directional shot.|
+|![](http://i.imgur.com/w8L56RJ.png)|Midboss: The Trump Final Robot Phase 2|125|5,000|A five-burst shot of one two, three, two then one bullets.|
+|![](http://i.imgur.com/Dsg6jsq.png)|Midboss: The Trump Final Robot Phase 3|130|5,000|Constant two-bullet bursts.|
+|![](http://i.imgur.com/QX4RgCs.png)|Midboss Part: The Trump Final Robot Phase 3 Machine Gun|40|500|Constant three-bullet bursts.|
+|![](http://i.imgur.com/VCFv66W.png)|Midboss: The Trump Final Robot Phase 4|125|5,000|Constant multi-directional shot.|
+|![](http://i.imgur.com/fR7Jvjl.png)|Midboss: The Trump Final Robot Phase 5|220|20,000|Steady multi-directional shot.|
 |![](http://i.imgur.com/vTxQDSF.png)|Midboss Part: The Trump Final Robot Phase 5 Mini Helicopters|5|500|Steady forward bursts.|
-|![](http://i.imgur.com/qitmV5d.png)|Midboss Part: The Trump Final Robot Phase 5 Arm| | |Steady forward bursts.|
-|![](http://i.imgur.com/1C3rvjn.png)|Midboss Part: The Trump Final Robot Phase 5 Gun| | |Steady tri-directional shots.|
+|![](http://i.imgur.com/qitmV5d.png)|Midboss Part: The Trump Final Robot Phase 5 Arm|100|800|Steady forward bursts.|
+|![](http://i.imgur.com/1C3rvjn.png)|Midboss Part: The Trump Final Robot Phase 5 Gun|40|500|Steady tri-directional shots.|
 |![](http://i.imgur.com/312ZTs3.png)|Midboss: Seal| | | Two attack patterns. Constant all-rounded shots, and triple penta-diectional shots.|
 |![](http://i.imgur.com/aTspoFF.png)|Final Boss: Atler, the Mirror Guardian| | |Several attack patterns. 4 Multi-directional shots, 6 multi-directional shots, double multi-directional shots. Also summons a giant pilar that shots a tri-directional shot, two giant spiky balls that move through the screen and 5 small fairies that shot a two-bullet shot.|
 
