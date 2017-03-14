@@ -5,12 +5,12 @@
     - 3.1 [Castle](https://github.com/EdgyPoint/Project-1/wiki/Art/#castle)
     - 3.2 [Jungle](https://github.com/EdgyPoint/Project-1/wiki/Art/#jungle)
     - 3.3 [Village](https://github.com/EdgyPoint/Project-1/wiki/Art/#village)
-  - 3.4 [Sea](https://github.com/EdgyPoint/Project-1/wiki/Art/#sea)
-  - 3.5 [Mine](https://github.com/EdgyPoint/Project-1/wiki/Art/#mine)
-  - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/#ruins)
-  - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/#sanctuary)
-  - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/#atler)
-  - 3.9 [Level backgrounds](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-backgrounds)
+    - 3.4 [Sea](https://github.com/EdgyPoint/Project-1/wiki/Art/#sea)
+    - 3.5 [Mine](https://github.com/EdgyPoint/Project-1/wiki/Art/#mine)
+    - 3.6 [Ruins](https://github.com/EdgyPoint/Project-1/wiki/Art/#ruins)
+    - 3.7 [Sanctuary](https://github.com/EdgyPoint/Project-1/wiki/Art/#sanctuary)
+    - 3.8 [Atler](https://github.com/EdgyPoint/Project-1/wiki/Art/#atler)
+    - 3.9 [Level backgrounds](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-backgrounds)
 
 ## Mood Analysis
 
