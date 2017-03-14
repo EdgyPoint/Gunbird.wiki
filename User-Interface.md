@@ -16,19 +16,19 @@ The main purpose of this screen is to attract players to play the game. As all c
 show exactly how the game is, for the players to know what is the game about without need to explain it in text.
 
 
-##Start Menu
+## Start Menu
 
 ![](http://i.imgur.com/baglBMf.png)
 
 This menu is just a stationary screen with the title of the game, the words "START" in the middle of the screen and the current credit on the bottom. When the player presses the "START" button, the Character Selection menu appears.
 
-##Character Selection
+## Character Selection
 
 ![](http://i.imgur.com/4b9q26T.png) ![](http://i.imgur.com/7B4NtSh.png) ![](http://i.imgur.com/dCmtunf.png) ![](http://i.imgur.com/kjTEdt6.png) ![](http://i.imgur.com/mAYDUc1.png)
 
 In this screen, the five characters of the game are shown on the bottom of the screen, and hovering the cursor over each of them shows a mugshot, a full-body sprite, and the name of said character. In the bottom of the screen there is a countdown ninonino from 9 to 0, and if the time expires, the game will automatically select the character where the cursor is at the moment.
 
-##Game HUD
+## Game HUD
 
 ![](http://i.imgur.com/Shon0mt.png)
 
