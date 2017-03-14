@@ -1,6 +1,6 @@
 ### Index
 1. [History of the game](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#history-of-the-game)
-  - 1.1 [Mobile Light Force](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#mobile-light-force)
+    - 1.1 [Mobile Light Force](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#mobile-light-force)
 2. [Technical profile](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#technical-profile)
 3. [Genre](https://github.com/EdgyPoint/Project-1/wiki/General-Analysis#genre)
 
