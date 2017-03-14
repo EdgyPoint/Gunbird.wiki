@@ -1,7 +1,7 @@
 ### Index
-* 1. [Mood Analysis](https://github.com/EdgyPoint/Project-1/wiki/Art#mood-analysis)
-* 2. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/Art/#sprites)
-* 3. [Level Art](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-art)
+1. [Mood Analysis](https://github.com/EdgyPoint/Project-1/wiki/Art#mood-analysis)
+2. [Sprites](https://github.com/EdgyPoint/Project-1/wiki/Art/#sprites)
+3. [Level Art](https://github.com/EdgyPoint/Project-1/wiki/Art/#level-art)
   - 3.1 [Castle](https://github.com/EdgyPoint/Project-1/wiki/Art/#castle)
   - 3.2 [Jungle](https://github.com/EdgyPoint/Project-1/wiki/Art/#jungle)
   - 3.3 [Village](https://github.com/EdgyPoint/Project-1/wiki/Art/#village)
