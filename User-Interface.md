@@ -16,25 +16,30 @@ The main purpose of this screen is to attract players to play the game. As all c
 show exactly how the game is, for the players to know what is the game about without need to explain it in text.
 
 
-## Start Menu
+##Start Menu
+
 ![](http://i.imgur.com/baglBMf.png)
 
 This menu is just a stationary screen with the title of the game, the words "START" in the middle of the screen and the current credit on the bottom. When the player presses the "START" button, the Character Selection menu appears.
 
 ##Character Selection
+
 ![](http://i.imgur.com/4b9q26T.png) ![](http://i.imgur.com/7B4NtSh.png) ![](http://i.imgur.com/dCmtunf.png) ![](http://i.imgur.com/kjTEdt6.png) ![](http://i.imgur.com/mAYDUc1.png)
 
 In this screen, the five characters of the game are shown on the bottom of the screen, and hovering the cursor over each of them shows a mugshot, a full-body sprite, and the name of said character. In the bottom of the screen there is a countdown ninonino from 9 to 0, and if the time expires, the game will automatically select the character where the cursor is at the moment.
 
 ##Game HUD
+
 ![](http://i.imgur.com/Shon0mt.png)
 
 The game HUD displays the data of Player 1 in the left of the screen and the one of Player 2 in the right. Each player's data consists of the score, shown on the top of the screen. Under the score is the current amount of lives the player has left. Upon dying, the player will lose a life. On the bottom of the screen there is the amount of bombs each player currently has. If only one person is playing, on the top-right corner it will appear "INSERT COIN" if there isn't credit available, or "START" if there is, and on the bottom-right corner the Credit that is available is displayed.
 
 ## Game Over Screen
+
 ![](http://i.imgur.com/7awBQLY.png)
 
 When the player hasn't got any extra lives left, it will be a Game Over and this screen will show up. It will endarken the scenario and characters and show a "GAME OVER" message, and below it "CONTINUE?" and a counter. Also on the bottom of the screen the current credit will be shown. If the timer expires and the player hasn't hit START, the game will return to the looping cutscene.
 
 ## Sprites
+
 All sprites of the game's UI are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/UI).
