@@ -33,7 +33,7 @@ Gunbird used an Upright cabinet with a _Psikyo 1st Generation_ arcade system boa
 
 The cabinet used a Motorola 68020 CPU and a PIC16C57 microcontroller and had a raster resolution of 224 x 320 pixels(vertical) with 4096 colors. Since Gunbird could be played either alone or with another player, the cabinet has two controlers. 
 
-##Genre
+## Genre
 _Gunbird_ is a _Shoot 'em up_ game. _Shoot 'em ups_ are games where the player controls a character that must shoot at enemies that keep appearing, in a top-view perspective, usually obtaining power-ups that improve their shooting. The first _Shoot 'em up_ game is the known _Space Invaders_, which was released in 1978, even though _Spacewar!_, a game created in 1962 to demonstrate the power of the PDP-1 computer, can be described as a first version of what later would become a _Shoot 'em up_.
 
 ![](http://www.thelogbook.com/phosphor/summer99/invader1.gif) 
