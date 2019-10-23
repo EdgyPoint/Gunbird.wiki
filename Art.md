@@ -30,7 +30,7 @@ Gunbird's [storyline](https://github.com/EdgyPoint/Project-1/wiki/Design#narrati
 
 
 ## Sprites
-All sprites in the game are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/Sprites).
+All sprites in the game are stored [here](https://github.com/EdgyPoint/Gunbird/tree/1.0/assets/Sprites).
 
 ## Level art
 
