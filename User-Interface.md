@@ -42,4 +42,4 @@ When the player hasn't got any extra lives left, it will be a Game Over and this
 
 ## Sprites
 
-All sprites of the game's UI are stored [here](https://github.com/EdgyPoint/Project-1/tree/master/UI).
+All sprites of the game's UI are stored [here](https://github.com/EdgyPoint/Gunbird/tree/1.0/assets).
